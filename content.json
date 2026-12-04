@@ -1,0 +1,862 @@
+{
+  "home": [
+    [
+      "h1",
+      "Making Precision Medicine Work for Mental Health"
+    ],
+    [
+      "h4",
+      "Unlocking the biological mechanisms of neuropsychiatric symptoms through real-world data."
+    ],
+    [
+      "p",
+      "We translate the lived experience of patients and providers into usable real-world data, giving scientific investigators the insights they need to advance biological discovery and improve how psychiatric illness is understood and treated."
+    ],
+    [
+      "p",
+      "We strive for a world where mental and physical health are treated with equal importance and free from stigma—and where every person experiencing psychiatric symptoms has access to the care they need to heal and thrive."
+    ],
+    [
+      "h2",
+      "What We Do"
+    ],
+    [
+      "p",
+      "As strategy and systems consultants, we work with clinicians, investigators, and organizations to integrate rigorous research practices into care environments, bridging science, clinical care, and lived experience to support discovery and improve outcomes."
+    ],
+    [
+      "h4",
+      "People-Centered Study Design"
+    ],
+    [
+      "p",
+      "We design research frameworks that integrate clinical insight, lived experience, and molecular science."
+    ],
+    [
+      "h4",
+      "Custom Data Collection Tools"
+    ],
+    [
+      "p",
+      "We build data tools that fit naturally into clinical and community workflows, enabling reliable research-grade data collection."
+    ],
+    [
+      "h4",
+      "Cross-Sector Collaboration Strategy"
+    ],
+    [
+      "p",
+      "We connect science, care, and community so research insights can drive coordinated real-world change."
+    ],
+    [
+      "h2",
+      "A New Approach to Mental Health Research"
+    ],
+    [
+      "p",
+      "Psychiatric illness does not exist in isolation. It is intertwined throughout the neurologic, immune, and metabolic systems."
+    ],
+    [
+      "p",
+      "Traditional research models were not designed to capture this level of biological and clinical complexity. As a result, they often fail the people most affected by serious mental illness, who still die 10–25 years earlier than their peers, most often from preventable disease."
+    ],
+    [
+      "p",
+      "At Sparks, we believe this is not simply a care gap. It reflects a design flaw in how research is conducted."
+    ],
+    [
+      "h2",
+      "Who We Work With"
+    ],
+    [
+      "h4",
+      "Researchers & Innovators"
+    ],
+    [
+      "p",
+      "We help investigators design natural history studies, longitudinal cohorts, and real-world datasets that support discovery of the biological mechanisms underlying neuropsychiatric symptoms."
+    ],
+    [
+      "h4",
+      "Mental Health Experts"
+    ],
+    [
+      "p",
+      "We work with clinicians to translate clinical insight and lived experience into structured research data that advances ethical, evidence-based discovery."
+    ],
+    [
+      "h4",
+      "Healthcare Organizations"
+    ],
+    [
+      "p",
+      "We help health systems, foundations, and advocacy organizations build research frameworks and collaborative networks that connect scientific discovery with real-world care."
+    ],
+    [
+      "p",
+      "Together, these partnerships form a growing ecosystem designed to accelerate precision medicine discovery in mental health."
+    ],
+    [
+      "h2",
+      "The Sparks Ecosystem"
+    ],
+    [
+      "h4",
+      "Cultivating a precision medicine ecosystem for mental health"
+    ],
+    [
+      "p",
+      "The Sparks Ecosystem connects clinicians, researchers, patients, and organizations to build collaborative research frameworks that reflect how neuropsychiatric illness is experienced in real life."
+    ],
+    [
+      "p",
+      "Together, these partnerships generate the structured data and shared insight needed to uncover the biological mechanisms underlying neuropsychiatric symptoms."
+    ],
+    [
+      "h2",
+      "Let’s Redesign Mental Health Research Together"
+    ],
+    [
+      "p",
+      "We’re building a future where discovery, care, and real-world insight work together so research can improve outcomes for the people and communities it serves."
+    ],
+    [
+      "p",
+      "When science embraces real life, healing begins."
+    ]
+  ],
+  "about": [
+    [
+      "h1",
+      "MENTAL HEALTH DISCOVERY NEEDS CONTEXT"
+    ],
+    [
+      "p",
+      "Our mission is to bridge molecular discovery, clinical insight, and lived experience to uncover the biological mechanisms underlying neuropsychiatric symptoms."
+    ],
+    [
+      "p",
+      "We help connect scientific discovery with real-world care, building collaborative frameworks that allow research to reflect how people actually experience illness."
+    ],
+    [
+      "h2",
+      "Our Approach"
+    ],
+    [
+      "h4",
+      "Real-World Research That Reflects The Whole Patient"
+    ],
+    [
+      "p",
+      "We provide research operations, project management, and data collection support needed for collaboration between scientific investigators and frontline mental health providers."
+    ],
+    [
+      "p",
+      "Our work integrates research into real-world care environments while maintaining the scientific rigor required for meaningful discovery."
+    ],
+    [
+      "h4",
+      "Documenting the Natural History of Complex Illness"
+    ],
+    [
+      "p",
+      "We help partners capture the natural history of complex neuropsychiatric and neuroimmune conditions, enabling researchers to understand how illness evolves over time across multiple specialties and biological systems."
+    ],
+    [
+      "h4",
+      "Structuring Data for Deeper Insight"
+    ],
+    [
+      "p",
+      "By standardizing data across care environments, we enable cross-disciplinary collaboration and generate insights into disease mechanisms, progression, and opportunities for intervention."
+    ],
+    [
+      "h4",
+      "Trauma-Informed Consulting"
+    ],
+    [
+      "p",
+      "At Sparks, we recognize that trauma is not limited to patients. Systems become strained while providers and other professionals hold the cumulative burden of high-stakes work in environments that struggle to meet the needs of the people they serve."
+    ],
+    [
+      "p",
+      "Our approach acknowledges these realities and designs strategies that support resilience, collaboration, and sustainable change."
+    ],
+    [
+      "h4",
+      "Cultivating an Ecosystem that Supports Precision Medicine"
+    ],
+    [
+      "p",
+      "We bring together clinicians, researchers, patients, and healthcare organizations to build collaborative research frameworks that operate within real-world environments."
+    ],
+    [
+      "p",
+      "This ecosystem approach connects clinical insight, scientific discovery, and lived experience so research can reflect the complexity of psychiatric illness."
+    ],
+    [
+      "p",
+      "When discovery begins with real-world patient data, precision medicine in mental health becomes possible."
+    ],
+    [
+      "h2",
+      "Why Focus on Neuroimmune Psychiatry?"
+    ],
+    [
+      "p",
+      "Psychiatric illness does not exist in isolation. It often intersects with immune, metabolic, and neurological systems."
+    ],
+    [
+      "p",
+      "Neuroimmune psychiatry explores how immune dysfunction, infection, and inflammation influence brain function and contribute to psychiatric symptoms."
+    ],
+    [
+      "p",
+      "This systems-based perspective challenges the long-standing divide between mental and physical illness and offers a more integrated understanding of brain and body health."
+    ],
+    [
+      "p",
+      "We are especially grateful to the PANS/PANDAS community, whose advocacy and lived experience have helped illuminate many of these mechanisms and advance awareness of neuroimmune contributions to psychiatric illness."
+    ],
+    [
+      "p",
+      "As research progresses, scientists are also identifying important overlaps between neuroimmune psychiatric conditions and neurodegenerative diseases such as Alzheimer’s and Parkinson’s. These connections highlight the importance of studying psychiatric symptoms across the lifespan and linking early neurodevelopment to later-life disease."
+    ],
+    [
+      "h2",
+      "Meet the Team"
+    ],
+    [
+      "h4",
+      "Mary Sparks, Principal & Founder"
+    ],
+    [
+      "p",
+      "I founded Sparks Healthcare Solutions after witnessing firsthand how the healthcare system often fails individuals with complex autoimmune and mental health conditions."
+    ],
+    [
+      "p",
+      "As a parent, advocate, and research professional, I repeatedly saw the same pattern: families navigating fragmented systems, providers working without adequate support, and early warning signs of serious mental illness going unrecognized."
+    ],
+    [
+      "p",
+      "These experiences led me to a simple but urgent realization: science, clinical practice, and society must work together if we are going to fix what is broken."
+    ],
+    [
+      "p",
+      "My background spans clinical research management, program development, advocacy, and entrepreneurship. I have led strategic initiatives at major academic medical centers, managed multi-million-dollar research portfolios, and helped organizations design programs that connect research with real-world care."
+    ],
+    [
+      "p",
+      "This cross-sector experience provides a unique vantage point on how disconnected our systems have become—and how much potential exists when discovery, care, and lived experience are brought together."
+    ],
+    [
+      "p",
+      "That perspective ultimately led to the creation of the Sparks ecosystem and the emerging PM4MH initiative, both focused on advancing precision medicine for mental health."
+    ],
+    [
+      "h4",
+      "Joe Wizda, Software Architect"
+    ],
+    [
+      "p",
+      "Joe Wizda brings deep expertise in software architecture and systems engineering to Sparks."
+    ],
+    [
+      "p",
+      "He has developed and scaled high-traffic platforms, including Catalina HUB360—used by brands such as Kraft, Walgreens, and Nestlé—while ensuring strong data security and GDPR compliance."
+    ],
+    [
+      "p",
+      "Joe’s work focuses on designing systems that make complex technologies seamless and accessible for end users. As a Release Train Engineer (RTE) and Scrum Master, he specializes in building collaborative environments that help teams deliver measurable results through Agile development practices."
+    ],
+    [
+      "h4",
+      "Ellie Volckhausen"
+    ],
+    [
+      "p",
+      "Brand Consultant, Designer & Web Designer"
+    ],
+    [
+      "p",
+      "Ellie Volckhausen is a brand consultant, designer, and web designer with more than two decades of experience across healthcare, publishing, and digital products. A cofounder and creative director of BØLT Creative, she previously served as Principal Designer and Design Director at O’Reilly Media. At Sparks Healthcare Solutions, Ellie brings together brand strategy, visual storytelling, and web design to make complex ideas clear, approachable, and engaging."
+    ],
+    [
+      "h2",
+      "Looking Ahead: PM4MH"
+    ],
+    [
+      "p",
+      "Insights emerging from this work are informing the development of PM4MH (Precision Medicine for Mental Health) — an emerging nonprofit initiative focused on building the shared research infrastructure needed to uncover the biological mechanisms underlying neuropsychiatric symptoms."
+    ],
+    [
+      "p",
+      "By connecting real-world clinical insight with biological discovery, PM4MH aims to accelerate precision medicine approaches to mental health across diseases and throughout the lifespan."
+    ],
+    [
+      "h2",
+      "Let’s Redesign Mental Health Research Together"
+    ],
+    [
+      "p",
+      "If our mission resonates with you, we invite you to explore how collaboration can help accelerate discovery and improve care."
+    ],
+    [
+      "p",
+      "When science embraces real life, healing begins."
+    ]
+  ],
+  "ecosystem": [
+    [
+      "h1",
+      "Cultivating a Precision Medicine ECOSYSTEM"
+    ],
+    [
+      "p",
+      "Mental health research remains deeply fragmented—separated from physical health and divided across specialties, disciplines, and delivery settings."
+    ],
+    [
+      "p",
+      "The Sparks ecosystem brings these perspectives together to generate the real-world insight needed to better understand neuropsychiatric illness."
+    ],
+    [
+      "h2",
+      "A Research Ecosystem That Reflects Real Life"
+    ],
+    [
+      "p",
+      "People experiencing neuropsychiatric symptoms that do not respond to conventional treatments often suffer from complex, multi-system conditions, forcing them to embark on diagnostic journeys that can unfold over many years across homes, schools, clinics, and communities. Yet most mental health research captures only a small portion of that experience."
+    ],
+    [
+      "p",
+      "The Sparks ecosystem helps bridge this gap by connecting clinicians, researchers, patients, and healthcare organizations to generate structured data within real-world care environments."
+    ],
+    [
+      "p",
+      "By integrating clinical observation, lived experience, and biological insight, this approach creates the deeply characterized datasets needed to better understand complex neuropsychiatric conditions."
+    ],
+    [
+      "h2",
+      "Understanding the Biological Roots of Psychiatric Symptoms"
+    ],
+    [
+      "p",
+      "Psychiatric symptoms often emerge from interactions between biological processes, psychological experience, and functional changes across the body and brain. These interactions can look different across stages of development and throughout the lifespan."
+    ],
+    [
+      "h4",
+      "Biological Insights"
+    ],
+    [
+      "p",
+      "Genetics, immune function, infection, inflammation, metabolism, and other physiological processes that influence brain health."
+    ],
+    [
+      "h4",
+      "Psychological Insights"
+    ],
+    [
+      "p",
+      "Cognition, behavior, emotional experience, and developmental context."
+    ],
+    [
+      "h4",
+      "Functional Insights"
+    ],
+    [
+      "p",
+      "Daily functioning, learning, communication, somatic symptoms, and real-world outcomes across home, school, and community environments."
+    ],
+    [
+      "h2",
+      "Who Participates in the Ecosystem"
+    ],
+    [
+      "h4",
+      "Experts Through Experience"
+    ],
+    [
+      "p",
+      "Patients, caregivers, and advocates who provide critical insight into illness onset, family history, and long-term outcomes."
+    ],
+    [
+      "h4",
+      "Mental Health Providers"
+    ],
+    [
+      "p",
+      "Psychiatrists, psychologists, therapists, and behavioral health professionals who contribute frontline clinical insight."
+    ],
+    [
+      "h4",
+      "Clinical & Medical Specialists"
+    ],
+    [
+      "p",
+      "Physicians, nurse practitioners, physician associates, and other clinicians who investigate the biological contributors to neuropsychiatric symptoms."
+    ],
+    [
+      "h4",
+      "Scientific Researchers"
+    ],
+    [
+      "p",
+      "Geneticists, molecular biologists, and data scientists studying disease mechanisms and population-level patterns."
+    ],
+    [
+      "h4",
+      "Community & Service Providers"
+    ],
+    [
+      "p",
+      "Educators, rehabilitation specialists, and social service professionals who support patients across real-world environments."
+    ],
+    [
+      "h4",
+      "Healthcare Impact Partners"
+    ],
+    [
+      "p",
+      "Philanthropists, policymakers, payers, and health systems leaders who shape the systems that determine access, equity, and long-term outcomes."
+    ],
+    [
+      "p",
+      "Precision medicine in mental health will emerge when discovery begins in the environments where care actually happens."
+    ],
+    [
+      "h2",
+      "Why This Ecosystem Matters"
+    ],
+    [
+      "p",
+      "Despite advances in genomics, immunology, and data science, the systems that drive research and innovation are rarely designed to address chronic, complex, multi-system illness."
+    ],
+    [
+      "p",
+      "Traditional research models often prioritize narrowly defined conditions and short-term outcomes, while many neuropsychiatric conditions unfold across multiple biological systems and over long periods of time. As a result, many patients live for years with symptoms that science still struggles to explain."
+    ],
+    [
+      "p",
+      "The Sparks ecosystem addresses this gap by bringing together expertise across disciplines and care environments to build the collaborative research infrastructure needed to accelerate precision medicine discovery in mental health."
+    ],
+    [
+      "h2",
+      "Shaping the Future of Mental Health Research"
+    ],
+    [
+      "p",
+      "The Sparks ecosystem brings together the people, insights, and systems needed to rethink how mental health research is conducted."
+    ],
+    [
+      "p",
+      "Insights emerging from this work are informing the development of PM4MH (Precision Medicine for Mental Health)—an emerging nonprofit initiative building the shared research infrastructure needed to uncover the biological mechanisms underlying neuropsychiatric symptoms in complex illness."
+    ],
+    [
+      "p",
+      "By connecting real-world clinical observation with biological discovery, PM4MH will help accelerate precision medicine in mental health."
+    ],
+    [
+      "h4",
+      "PM4MH"
+    ],
+    [
+      "p",
+      "Discovering the biology of neuropsychiatric symptoms"
+    ]
+  ],
+  "mental-health-experts": [
+    [
+      "h1",
+      "Converting Clinical Insights Into PHENOTYPES"
+    ],
+    [
+      "p",
+      "We help mental health professionals translate their deep understanding of patients into meaningful phenotypes that advance scientific discovery and improve care—without adding burden to providers, patients, or caregivers."
+    ],
+    [
+      "h2",
+      "Supporting Healers as Scientific Partners"
+    ],
+    [
+      "h4",
+      "Relational Care That Enables Longitudinal Insight"
+    ],
+    [
+      "p",
+      "Mental health providers build the relationships that allow symptoms, recovery, and functional change to be observed over time. This continuity of care creates the longitudinal insight needed to understand how neuropsychiatric illness unfolds across real lives."
+    ],
+    [
+      "h4",
+      "Expanding Translational Research in Mental Health"
+    ],
+    [
+      "p",
+      "We help providers shape research workflows that fit naturally into clinical environments, allowing practices to operate more consistently and efficiently while leveraging research to continuously improve care."
+    ],
+    [
+      "h4",
+      "Capturing Real-World Functional Insight"
+    ],
+    [
+      "p",
+      "Providers are uniquely positioned to observe how neuropsychiatric symptoms affect learning, relationships, communication, and daily functioning—generating the functional data needed to define applicable phenotypes."
+    ],
+    [
+      "h4",
+      "Measuring Meaningful Outcomes"
+    ],
+    [
+      "p",
+      "Our frameworks help providers track progress in ways that reflect real-world improvement, strengthening evidence for the care models and interventions that truly support recovery."
+    ],
+    [
+      "h4",
+      "Advancing Discovery Through Care"
+    ],
+    [
+      "p",
+      "By connecting frontline clinical and functional insights with biological data and specimens, providers help shape the scientific questions that lead to better understanding and improved treatment."
+    ],
+    [
+      "p",
+      "At Sparks, we believe providers do not simply inform discovery. They elevate it."
+    ],
+    [
+      "p",
+      "“People, place, and purpose—these are the essential ingredients of healing.”"
+    ],
+    [
+      "p",
+      "—Dr. Thomas Insel, MD"
+    ],
+    [
+      "p",
+      "Former Director, National Institute of Mental Health"
+    ],
+    [
+      "h2",
+      "Who We Work With"
+    ],
+    [
+      "h4",
+      "Therapists & Mental Health Clinicians"
+    ],
+    [
+      "p",
+      "Psychiatrists, psychologists, therapists, and social workers who want to contribute frontline insight to research while strengthening evidence-based care."
+    ],
+    [
+      "h4",
+      "Integrative & Functional Medicine Clinicians"
+    ],
+    [
+      "p",
+      "Practitioners working with complex, multi-system conditions who often recognize the biological contributors to neuropsychiatric symptoms."
+    ],
+    [
+      "h4",
+      "Educators & Early Interventionists"
+    ],
+    [
+      "p",
+      "Counselors, special educators, OTs, SLPs, BCBAs, and teachers who play a critical role in early identification and developmental research."
+    ],
+    [
+      "h4",
+      "Community Behavioral Health Centers"
+    ],
+    [
+      "p",
+      "Programs serving diverse populations that need research partnerships that are practical, ethical, and meaningful."
+    ],
+    [
+      "h4",
+      "Health & Human Service Providers"
+    ],
+    [
+      "p",
+      "Organizations supporting families, crisis response, housing, and long-term care that can help capture real-world outcomes across systems."
+    ],
+    [
+      "h4",
+      "Recovery Services"
+    ],
+    [
+      "p",
+      "Programs supporting co-occurring conditions and long-term recovery that provide valuable longitudinal insight into outcomes."
+    ],
+    [
+      "h4",
+      "Employer-Driven Programs (EAPs)"
+    ],
+    [
+      "p",
+      "Organizations implementing mental health initiatives that benefit from research-ready tools to measure impact and improve care."
+    ],
+    [
+      "p",
+      "The environments where care happens should also be the environments where discovery begins."
+    ],
+    [
+      "h4",
+      "Looking Ahead"
+    ],
+    [
+      "p",
+      "Insights emerging from this work are informing the development of PM4MH (Precision Medicine for Mental Health), an emerging nonprofit initiative focused on building the shared research infrastructure needed to accelerate biological discovery in mental health."
+    ],
+    [
+      "h2",
+      "Let’s Redesign Mental Health Research Together"
+    ],
+    [
+      "p",
+      "Join a growing network of clinicians, researchers, and organizations working together to advance precision medicine discovery in mental health."
+    ],
+    [
+      "p",
+      "When science embraces real life, healing begins."
+    ]
+  ],
+  "researchers-%26-innovators": [
+    [
+      "h1",
+      "Connecting Molecular Discovery & Lived Experience"
+    ],
+    [
+      "p",
+      "Many of the biological questions underlying complex psychiatric illness remain unanswered because the datasets needed to study them do not yet exist. We help investigators design collaborative research that integrates molecular science with clinical insight and real-world data to advance precision medicine discovery in mental health."
+    ],
+    [
+      "h2",
+      "Supporting Research That Accelerates Discovery"
+    ],
+    [
+      "h4",
+      "Natural History and Longitudinal Cohort Studies"
+    ],
+    [
+      "p",
+      "We support studies that follow patients over time, enabling researchers to observe how neuropsychiatric symptoms emerge, evolve, and respond to care across the lifespan."
+    ],
+    [
+      "h4",
+      "Integrated Biological, Clinical, and Functional Data"
+    ],
+    [
+      "p",
+      "Our frameworks link molecular signals, clinical presentation, and real-world functioning to produce the deeply characterized phenotypes required for precision medicine discovery."
+    ],
+    [
+      "h4",
+      "Cross-Sector and Multidisciplinary Collaboration"
+    ],
+    [
+      "p",
+      "We facilitate collaborative research spanning healthcare systems, scientific disciplines, industry partners, and specialty care providers studying complex neuropsychiatric illness."
+    ],
+    [
+      "h4",
+      "Research Infrastructure for Real-World Care Environments"
+    ],
+    [
+      "p",
+      "We integrate research workflows into clinical and community settings, enabling biospecimen collection, longitudinal data capture, and future computational analysis."
+    ],
+    [
+      "p",
+      "The environments where care happens should also be the environments where discovery begins."
+    ],
+    [
+      "h2",
+      "Why Research Belongs in Real-World Care Environments"
+    ],
+    [
+      "p",
+      "Real-world research environments extend beyond traditional academic study sites to include community-based programs, schools, and other care settings where patients seek and receive support. By strengthening these environments with appropriate research infrastructure, providers can capture the full complexity of illness—generating empirical data that reflect clinical insight, real-world functional outcomes, biological samples, and data collected from organically diverse cohorts—including populations historically underserved or difficult to reach through traditional research models."
+    ],
+    [
+      "p",
+      "Collecting biospecimens alongside clinical and functional data—and repeating these measurements over time—makes it possible to link molecular signals, clinical presentation, and real-world functioning, producing the deeply characterized phenotypes needed to advance precision medicine discovery in mental health."
+    ],
+    [
+      "h2",
+      "Who We Work With"
+    ],
+    [
+      "h4",
+      "Academic investigators"
+    ],
+    [
+      "p",
+      "Researchers across medical specialties studying complex psychiatric, neurological, immunological, and systemic conditions who want to connect molecular discovery with real-world clinical insight."
+    ],
+    [
+      "h4",
+      "Genomics and molecular researchers"
+    ],
+    [
+      "p",
+      "Scientists investigating genetic, immune, and molecular mechanisms that may contribute to neuropsychiatric symptoms across diseases."
+    ],
+    [
+      "h4",
+      "Translational research groups"
+    ],
+    [
+      "p",
+      "Teams working to bridge scientific discovery and patient care by designing studies that translate biological insight into clinical application."
+    ],
+    [
+      "h4",
+      "Data scientists and population researchers"
+    ],
+    [
+      "p",
+      "Experts analyzing complex longitudinal datasets to identify patterns, risk factors, and disease trajectories across populations."
+    ],
+    [
+      "h4",
+      "Biotech and life sciences innovators"
+    ],
+    [
+      "p",
+      "Organizations developing new diagnostics, therapeutics, and technologies that rely on well-characterized clinical data and research infrastructure."
+    ],
+    [
+      "p",
+      "We believe science is key to healing—and the people it aims to help should be part of discovery."
+    ],
+    [
+      "h4",
+      "Looking Ahead"
+    ],
+    [
+      "p",
+      "Insights emerging from this work are informing the development of PM4MH (Precision Medicine for Mental Health), an emerging nonprofit initiative focused on building the shared research infrastructure needed to accelerate biological discovery in mental health."
+    ],
+    [
+      "h2",
+      "Let’s Redesign Mental Health Research Together"
+    ],
+    [
+      "p",
+      "Join a growing network of clinicians, researchers, and organizations working together to advance precision medicine discovery in mental health."
+    ],
+    [
+      "p",
+      "When science embraces real life, healing begins."
+    ]
+  ],
+  "funders-%26-advocates": [
+    [
+      "h1",
+      "Fuel Change That Delivers Real Impact"
+    ],
+    [
+      "p",
+      "Mission-driven funders and advocacy leaders are driving the next wave of mental health breakthroughs."
+    ],
+    [
+      "p",
+      "We help connect basic science, advocacy, and care innovation—so every investment and initiative supports research that’s rigorous, equitable, and designed for real-world impact."
+    ],
+    [
+      "h2",
+      "Who We Support"
+    ],
+    [
+      "h4",
+      "Philanthropists & Foundations"
+    ],
+    [
+      "p",
+      "Family foundations and donor-advised funds seeking strategic guidance to connect advocacy and discovery for sustainable impact."
+    ],
+    [
+      "h4",
+      "Advocacy & Nonprofit Coalitions"
+    ],
+    [
+      "p",
+      "Organizations mobilizing public awareness, legislative change, and equity in mental health who need science-backed frameworks to strengthen their impact."
+    ],
+    [
+      "h4",
+      "Public Sector Funders"
+    ],
+    [
+      "p",
+      "Government agencies advancing behavioral health infrastructure and precision medicine through evidence-based, cross-sector strategies."
+    ],
+    [
+      "h4",
+      "Employers & Payers"
+    ],
+    [
+      "p",
+      "Coalitions and health plans exploring scalable, data-informed mental health solutions that improve wellness and workforce sustainability."
+    ],
+    [
+      "h2",
+      "How We Increase Impact"
+    ],
+    [
+      "h4",
+      "Strategic Alignment"
+    ],
+    [
+      "p",
+      "We connect patient-driven priorities with scientific opportunity, building portfolios that accelerate translation and measurable outcomes."
+    ],
+    [
+      "h4",
+      "Collaborative Infrastructure"
+    ],
+    [
+      "p",
+      "We help funders, researchers, and advocates work together effectively—sharing data, resources, and long-term goals to unify science and social impact."
+    ],
+    [
+      "h4",
+      "Outcome Evaluation"
+    ],
+    [
+      "p",
+      "We design impact frameworks that track progress beyond the grant cycle, capturing systemic and population-wide change."
+    ],
+    [
+      "h2",
+      "Why Partner With Sparks?"
+    ],
+    [
+      "p",
+      "Sparks Healthcare Solutions brings a three-dimensional perspective—rooted in science, systems, and lived experience."
+    ],
+    [
+      "p",
+      "We understand the full continuum—from the rigor of molecular discovery, to the realities of care delivery, to the advocacy that drives social and political will."
+    ],
+    [
+      "p",
+      "By bridging these dimensions, we help funders and advocates align investments, strengthen partnerships, and ensure that every effort moves evidence into action."
+    ],
+    [
+      "p",
+      "We make sure your initiatives don’t just fund projects—they transform systems."
+    ],
+    [
+      "h2",
+      "Let's Reimagine Mental Health Together"
+    ],
+    [
+      "p",
+      "We’re building a future where science, advocacy, and care move as one—so every investment fuels inclusive, measurable, lasting change."
+    ],
+    [
+      "p",
+      "When science embraces real life, healing begins."
+    ]
+  ]
+}

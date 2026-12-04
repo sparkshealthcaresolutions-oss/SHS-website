@@ -60,8 +60,9 @@ for key,blocks in content.items():
      if partner:body+=img(images[list(labels)[j+1]],cls='partner-art',alt='')
      elif key=='home':body+=f'<span class="motif motif-{j}" aria-hidden="true"><i></i><i></i><i></i></span>'
      description=paras(ps)
-     if key=='about' and name=='Ellie Volckhausen':description=description.replace('BØLT Creative','<a class="bio-link" href="https://bolt-studios.com/">BØLT Creative</a>')
-     body+=f'<h3>{E(name)}</h3>'+description
+     if key=='about' and name.startswith('Ellie Volckhausen'):description=description.replace('BØLT Creative','<a class="bio-link" href="https://bolt-studios.com/">BØLT Creative</a>')
+     display_name=E(name).replace(' / BØLT, ', ' / BØLT<br>') if key=='about' and name.startswith('Ellie Volckhausen') else E(name)
+     body+=f'<h3>{display_name}</h3>'+description
      if partner:body+=f'<a class="text-link" href="{list(routes.values())[j+1]}">Explore partnership</a>'
      body+='</article>'
     body+='</div>'

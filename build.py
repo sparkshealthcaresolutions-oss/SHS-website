@@ -12,6 +12,7 @@ def slug(s):return re.sub('[^a-z0-9]+','-',s.lower()).strip('-')
 def img(name,cls='',alt='',lazy=True):
  variants=f' data-art-light="/assets/{name}.png" data-art-dark="/assets/{name}-dark.png"' if name not in {'cognitive-wellness','cognitive-wellness-extended'} and (A/(name+'-dark.png')).exists() else ''
  if name=='cognitive-wellness-extended':variants=' data-art-light="/assets/cognitive-wellness-extended-background-removed.png" data-art-dark="/assets/shs-head-approved.png"'
+ if name=='human-centered-care':variants=' data-art-light="/assets/human-centered-care.png" data-art-dark="/assets/human-centered-care-cream-dark.png"'
  if name=='collaborative-intelligence':variants=' data-art-light="/assets/collaborative-intelligence.png" data-art-dark="/assets/therapy-stained-glass-5609691de7-dark.png"'
  if name=='scientific-discovery':variants=' data-art-light="/assets/scientific-discovery.png" data-art-dark="/assets/microscope-4392701633-dark.png"'
  if name=='building-connections':
@@ -112,6 +113,15 @@ for key,blocks in content.items():
  if key=='ecosystem':body+='<div class="ecosystem-contact wrap"><a class="button" href="mailto:mary@sparkshealthcaresolutions.com">Learn more about PM4MH</a></div>'
  footer='<footer><div class="wrap footer-grid"><div>'+img('logo',cls='footer-logo',alt='Sparks Healthcare Solutions')+'<p>When science embraces real life,<br>healing begins.</p></div><div><h3>Explore</h3>'+a('home')+a('ecosystem')+a('about')+'</div><div><h3>Our partners</h3>'+''.join(a(k) for k in list(labels)[1:4])+'</div><div><h3>Let’s connect</h3><a href="mailto:info@sparkshealthcaresolutions.com">info@sparkshealthcaresolutions.com</a></div></div><div class="wrap footer-bottom">© 2026 Sparks Healthcare Solutions, LLC. All rights reserved.</div></footer>'
  page='<!doctype html><html lang="en" data-design-layout="atelier" data-design-palette="dark" data-design-font="manrope"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(labels[key])+' | Sparks Healthcare Solutions</title><meta name="description" content="'+E(next(v for t,v in intro if t=='p'))+'"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body data-page="'+key+'"><a class="skip" href="#main">Skip to content</a><header><div class="wrap header-inner">'+nav+'</div></header><main id="main" tabindex="-1">'+hero+body+'</main>'+footer+'</body></html>'
+ base_url='https://shs-website-drab.vercel.app'
+ social_title='Making Precision Medicine Work for Mental Health' if key=='home' else labels[key]+' | Sparks Healthcare Solutions'
+ description=next(v for t,v in intro if t=='p')
+ metadata='<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">'
+ for name,value in [('og:type','website'),('og:site_name','Sparks Healthcare Solutions'),('og:title',social_title),('og:description',description),('og:url',base_url+routes[key]),('og:image',base_url+'/assets/social-card.png'),('og:image:width','1200'),('og:image:height','630'),('og:image:alt','Making Precision Medicine Work for Mental Health — Sparks Healthcare Solutions')]:
+  metadata+='<meta property="'+name+'" content="'+E(value)+'">'
+ for name,value in [('twitter:card','summary_large_image'),('twitter:title',social_title),('twitter:description',description),('twitter:image',base_url+'/assets/social-card.png')]:
+  metadata+='<meta name="'+name+'" content="'+E(value)+'">'
+ page=page.replace('</head>',metadata+'</head>')
  for asset in ['style.css','app.js']:
   version=hashlib.sha256((D/asset).read_bytes()).hexdigest()[:12]
   page=page.replace('/'+asset+'"','/'+asset+'?v='+version+'"')

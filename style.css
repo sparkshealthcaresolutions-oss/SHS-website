@@ -346,7 +346,7 @@ html[data-design-palette="dark"] body[data-page="home"] .home-feature:nth-of-typ
 @media(min-width:1001px){html[data-design-layout="classic"] body[data-page="home"] .home-hero h1{font-size:clamp(48px,4.5vw,70px)}}
 @media(max-width:760px){
  body[data-page="home"] .home-hero .hero-statement{font-size:17px;margin-top:24px}
- html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-statement{width:100%;text-align:left}
+ html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-statement{width:100%;text-align:center}
  html[data-design-layout="atelier"] body[data-page="home"] .home-hero{padding-bottom:0}
  .partner-links,html[data-design-layout="atelier"] body[data-page="home"] .home-services .content-grid.three{grid-template-columns:1fr}
  body[data-page="home"] .home-services{padding-top:44px}

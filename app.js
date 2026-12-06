@@ -8,12 +8,13 @@ nav.querySelectorAll('a').forEach(a=>{if((decodeURIComponent(new URL(a.href).pat
 
 // Local design comparison controls; selections persist across preview pages.
 (()=>{
- const defaults={layout:'classic',font:'manrope',palette:'dark',spacing:'balanced'};
+ const defaults={layout:'atelier',font:'manrope',palette:'dark',spacing:'balanced'};
  const choices={layout:['classic','atelier'],font:['lato','manrope','source','editorial'],palette:['white','gold','aqua','watercolor','dark'],spacing:['balanced','airy']};
  let settings={...defaults};
  try{const saved=JSON.parse(localStorage.getItem('shs-design-options')||'{}');for(const k in choices)if(choices[k].includes(saved[k]))settings[k]=saved[k]}catch{}
  // Adopt the approved palette and font once, preserving the chosen layout.
  try{if(localStorage.getItem('shs-approved-theme')!=='1'){settings.font='manrope';settings.palette='dark';localStorage.setItem('shs-design-options',JSON.stringify(settings));localStorage.setItem('shs-approved-theme','1')}}catch{settings.font='manrope';settings.palette='dark'}
+ settings.layout='atelier';
  settings.font='manrope';
  if(!['dark','gold'].includes(settings.palette))settings.palette='dark';
  const themeToggle=document.createElement('button');

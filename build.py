@@ -21,7 +21,8 @@ def img(name,cls='',alt='',lazy=True):
  if name=='growth-and-vitality':variants=' data-art-light="/assets/growth-and-vitality.png" data-art-dark="/assets/tree-a57498d3bc-dark.png"'
  if name=='logo':variants=' data-art-light="/assets/logo.png" data-art-dark="/assets/logo-reverse-horizontal.svg"'
  if name=='cognitive-wellness-extended':name='shs-head-approved'
- return f'<img{variants} class="{cls}" src="/assets/{name}.png" alt="{E(alt)}" '+('loading="lazy"' if lazy else 'fetchpriority="high"')+'>'
+ initial_src=re.search(r'data-art-dark="([^"]+)"',variants).group(1) if variants else '/assets/'+name+'.png'
+ return f'<img{variants} class="{cls}" src="{initial_src}" alt="{E(alt)}" '+('loading="lazy"' if lazy else 'fetchpriority="high"')+'>'
 def paras(blocks):return ''.join(f'<{"h3" if t=="h4" else t}>{E(v)}</{"h3" if t=="h4" else t}>' for t,v in blocks)
 def render_home_sections(sections):
  out=''

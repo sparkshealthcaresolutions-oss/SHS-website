@@ -57,7 +57,7 @@ def render_home_sections(sections):
    if eyebrow:out+=f'<p class="eyebrow">{E(eyebrow)}</p>'
    out+=f'<h2>{E(heading)}</h2>'+paras([(t,v) for t,v in bs if t=='p'])+'</div></div></section>'
  return out
-nav='<a href="/" class="brand" aria-label="Sparks Healthcare Solutions home"><img data-art-light="/assets/logo.png" data-art-dark="/assets/logo-reverse-horizontal.svg" src="/assets/logo.png" alt="Sparks Healthcare Solutions" width="250" height="87"></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation">'+a('home')+''.join(a(k) for k in list(labels)[1:4])+a('ecosystem')+a('about')+'<a class="button small" href="mailto:info@sparkshealthcaresolutions.com">Get in Touch</a></nav>'
+nav='<a href="/" class="brand" aria-label="Sparks Healthcare Solutions home"><img data-art-light="/assets/logo.png" data-art-dark="/assets/logo-reverse-horizontal.svg" src="/assets/logo-reverse-horizontal.svg" alt="Sparks Healthcare Solutions" width="250" height="87"></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation">'+a('home')+''.join(a(k) for k in list(labels)[1:4])+a('ecosystem')+a('about')+'<a class="button small" href="mailto:info@sparkshealthcaresolutions.com">Get in Touch</a></nav>'
 for key,blocks in content.items():
  sections=[];intro=[]
  for t,v in blocks:

@@ -37,7 +37,7 @@ nav.querySelectorAll('a').forEach(a=>{if((decodeURIComponent(new URL(a.href).pat
  const minorWords=new Set(['a','an','the','and','but','or','nor','for','so','yet','as','at','by','in','of','on','per','to','up','via','with','from']);
  function applyHeadingCase(){
   for(const nodes of headingText){
-   const full=nodes.map(item=>item.text).join('');
+   const full=nodes.map(item=>item.text).join(' ');
    const words=[...full.matchAll(/[\p{L}\p{N}]+(?:[’'][\p{L}]+)*/gu)];let index=0;
    for(const item of nodes){
     item.node.nodeValue=settings.layout!=='atelier'?item.text:item.text.replace(/[\p{L}\p{N}]+(?:[’'][\p{L}]+)*/gu,word=>{

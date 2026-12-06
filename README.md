@@ -15,7 +15,7 @@ Run `python3 -m http.server 4173` in the repository root and open http://localho
 - `font-options.css`: font definitions.
 - `assets/`: artwork, logo variants, and fonts used by the site.
 
-Generated HTML is committed, so hosting does not require a build step. The design options panel remains available, and choices are saved in each visitor’s browser.
+Generated HTML is committed, so hosting does not require a build step. Manrope and dark navy are the defaults. The sun/moon toggle switches to ivory and remembers the choice. Design comparison controls are hidden.
 
 ## Hosting
 

@@ -1,0 +1,286 @@
+{
+  "/assets/bridge-328cf03bf9.png": {
+    "sha256": "328cf03bf9e9e98fc3bdac231fccbf00195ded1fd375cf3b370ddfa67522c829",
+    "width": 1008,
+    "height": 845,
+    "variants": [
+      {
+        "url": "/assets/bridge-328cf03bf9-328cf03bf9-640.webp",
+        "width": 640,
+        "height": 537,
+        "bytes": 264896
+      },
+      {
+        "url": "/assets/bridge-328cf03bf9-328cf03bf9-1008.webp",
+        "width": 1008,
+        "height": 845,
+        "bytes": 595488
+      }
+    ]
+  },
+  "/assets/cognitive-wellness-navy-nose.png": {
+    "sha256": "969211d593ef5109f6c0ca8db34bd90193ba39f255cafe08a74a567ad7d6fc01",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "url": "/assets/cognitive-wellness-navy-nose-969211d593-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 350952
+      },
+      {
+        "url": "/assets/cognitive-wellness-navy-nose-969211d593-1254.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 1170042
+      }
+    ]
+  },
+  "/assets/collaborative-intelligence.png": {
+    "sha256": "deb74c91ef2c598d0659a018167b7fb52f02c7205b4baf8feba33a13834d19ca",
+    "width": 2400,
+    "height": 2400,
+    "variants": [
+      {
+        "url": "/assets/collaborative-intelligence-deb74c91ef-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 399358
+      },
+      {
+        "url": "/assets/collaborative-intelligence-deb74c91ef-1280.webp",
+        "width": 1280,
+        "height": 1280,
+        "bytes": 1434584
+      },
+      {
+        "url": "/assets/collaborative-intelligence-deb74c91ef-1920.webp",
+        "width": 1920,
+        "height": 1920,
+        "bytes": 2951432
+      }
+    ]
+  },
+  "/assets/growth-and-vitality.png": {
+    "sha256": "7d1da968a9f48cf2df1de4e59553d4d001a05f017c2ab90aed17a7e19e45c73d",
+    "width": 460,
+    "height": 460,
+    "variants": [
+      {
+        "url": "/assets/growth-and-vitality-7d1da968a9-460.webp",
+        "width": 460,
+        "height": 460,
+        "bytes": 159870
+      }
+    ]
+  },
+  "/assets/holistic-integration-dark.png": {
+    "sha256": "a8f4aa28ccf9fd1be4623756d0a43e4cd76c537ff5d4f9257d6d5f839c6e3b70",
+    "width": 2048,
+    "height": 2048,
+    "variants": [
+      {
+        "url": "/assets/holistic-integration-dark-a8f4aa28cc-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 338612
+      },
+      {
+        "url": "/assets/holistic-integration-dark-a8f4aa28cc-1280.webp",
+        "width": 1280,
+        "height": 1280,
+        "bytes": 1174860
+      },
+      {
+        "url": "/assets/holistic-integration-dark-a8f4aa28cc-1920.webp",
+        "width": 1920,
+        "height": 1920,
+        "bytes": 2386362
+      }
+    ]
+  },
+  "/assets/holistic-integration.png": {
+    "sha256": "39837c83f5217ed46eca6ec6bb227714527d4dfc7ef99be0ea48796397437dcc",
+    "width": 2048,
+    "height": 2048,
+    "variants": [
+      {
+        "url": "/assets/holistic-integration-39837c83f5-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 345576
+      },
+      {
+        "url": "/assets/holistic-integration-39837c83f5-1280.webp",
+        "width": 1280,
+        "height": 1280,
+        "bytes": 1177042
+      },
+      {
+        "url": "/assets/holistic-integration-39837c83f5-1920.webp",
+        "width": 1920,
+        "height": 1920,
+        "bytes": 2377506
+      }
+    ]
+  },
+  "/assets/human-centered-care-orbs-dark.png": {
+    "sha256": "02773aa9b8f68abce1dc58d31e2be5bee477fb2e3d5ff24817ad2bc9077705f7",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "url": "/assets/human-centered-care-orbs-dark-02773aa9b8-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 370866
+      },
+      {
+        "url": "/assets/human-centered-care-orbs-dark-02773aa9b8-1254.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 1202470
+      }
+    ]
+  },
+  "/assets/human-centered-care.png": {
+    "sha256": "f9b9a13e9000a5657d3df073dda892ae64a4fa957056966fff1e4ba9f37cc982",
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "url": "/assets/human-centered-care-f9b9a13e90-512.webp",
+        "width": 512,
+        "height": 512,
+        "bytes": 255370
+      }
+    ]
+  },
+  "/assets/logo.png": {
+    "sha256": "06ac4901d59c80eb244275208111b4eff7d6ac0a956f56e7999480e4355efdb7",
+    "width": 3950,
+    "height": 1321,
+    "variants": [
+      {
+        "url": "/assets/logo-06ac4901d5-640.webp",
+        "width": 640,
+        "height": 214,
+        "bytes": 45574
+      },
+      {
+        "url": "/assets/logo-06ac4901d5-1280.webp",
+        "width": 1280,
+        "height": 428,
+        "bytes": 95152
+      },
+      {
+        "url": "/assets/logo-06ac4901d5-1920.webp",
+        "width": 1920,
+        "height": 642,
+        "bytes": 148846
+      }
+    ]
+  },
+  "/assets/microscope-ba66d3b6cc-dark.png": {
+    "sha256": "ba66d3b6ccce1543021d907adba2ce4df667734c29ffe4dbed96b2492f4d9593",
+    "width": 1008,
+    "height": 1008,
+    "variants": [
+      {
+        "url": "/assets/microscope-ba66d3b6cc-dark-ba66d3b6cc-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 295064
+      },
+      {
+        "url": "/assets/microscope-ba66d3b6cc-dark-ba66d3b6cc-1008.webp",
+        "width": 1008,
+        "height": 1008,
+        "bytes": 607090
+      }
+    ]
+  },
+  "/assets/scientific-discovery.png": {
+    "sha256": "caf004535441748038caca6d64dccf0c37f7bc575a5d74b564c079c14da9757b",
+    "width": 2048,
+    "height": 2048,
+    "variants": [
+      {
+        "url": "/assets/scientific-discovery-caf0045354-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 465742
+      },
+      {
+        "url": "/assets/scientific-discovery-caf0045354-1280.webp",
+        "width": 1280,
+        "height": 1280,
+        "bytes": 1537438
+      },
+      {
+        "url": "/assets/scientific-discovery-caf0045354-1920.webp",
+        "width": 1920,
+        "height": 1920,
+        "bytes": 3014460
+      }
+    ]
+  },
+  "/assets/shs-head-navy-nose.png": {
+    "sha256": "fdb6cbea7812b0ce58265a1e44296f12c380bf95b1214036c6adaf8e5fa2b148",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "url": "/assets/shs-head-navy-nose-fdb6cbea78-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 297620
+      },
+      {
+        "url": "/assets/shs-head-navy-nose-fdb6cbea78-1254.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 982114
+      }
+    ]
+  },
+  "/assets/therapy-stained-glass-90d73d1355-dark.png": {
+    "sha256": "90d73d1355fd1bac45ea4d252e96fa993d29c358a0e48adb41676ab748058c00",
+    "width": 1008,
+    "height": 1008,
+    "variants": [
+      {
+        "url": "/assets/therapy-stained-glass-90d73d1355-dark-90d73d1355-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 533544
+      },
+      {
+        "url": "/assets/therapy-stained-glass-90d73d1355-dark-90d73d1355-1008.webp",
+        "width": 1008,
+        "height": 1008,
+        "bytes": 1236114
+      }
+    ]
+  },
+  "/assets/tree-bae87afa93-dark.png": {
+    "sha256": "bae87afa939f5ad8c00012810ca481c8fe5f111b1f0c0226aa885304acc78059",
+    "width": 1008,
+    "height": 1008,
+    "variants": [
+      {
+        "url": "/assets/tree-bae87afa93-dark-bae87afa93-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 385020
+      },
+      {
+        "url": "/assets/tree-bae87afa93-dark-bae87afa93-1008.webp",
+        "width": 1008,
+        "height": 1008,
+        "bytes": 764934
+      }
+    ]
+  }
+}

@@ -279,8 +279,8 @@ html[data-design-layout] .home-hero:after{background-color:transparent;mix-blend
 .hero-art img,.partner-art,.feature-art{mix-blend-mode:normal}
 
 /* Palette-specific assets: originals on light, feathered copies on dark. */
-html{--head-art:url('/assets/cognitive-wellness-extended-background-removed.png')}
-html[data-design-palette="dark"]{--head-art:url('/assets/shs-head-approved.png')}
+html{--head-art:url('/assets/cognitive-wellness-navy-nose.png')}
+html[data-design-palette="dark"]{--head-art:url('/assets/shs-head-navy-nose.png')}
 html:not([data-design-palette="dark"]) .hero-art,
 html:not([data-design-palette="dark"]) .home-hero .hero-art,
 html:not([data-design-palette="dark"]) .partner-art,
@@ -431,3 +431,9 @@ html[data-design-palette="gold"] :focus-visible{outline-color:#1b3b73}
 .theme-toggle{min-width:44px;min-height:44px}
 @media(max-width:420px){.header-inner{gap:10px}.header-inner .brand{width:150px}.menu-toggle{padding:8px;min-height:44px}.header-inner .theme-toggle{flex-basis:44px;margin-left:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Keep the enlarged therapy artwork inside the narrow viewport. */
+@media(max-width:760px){body[data-page="ecosystem"] .inner-hero{overflow-x:clip}}
+
+/* The keyboard skip link keeps high contrast in either theme. */
+html[data-design-palette] body a.skip:is(:link,:visited,:hover,:focus){color:#0d2347;background:#fff}

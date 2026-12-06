@@ -1,9 +1,16 @@
 from pathlib import Path
 import json,shutil,html,re,hashlib
+from performance import enhance,write_css
 R=Path(__file__).resolve().parent;D=R;A=D/'assets'
 content=json.loads((R/'content.json').read_text())
 labels={'home':'Home','researchers-%26-innovators':'Researchers & Innovators','mental-health-experts':'Mental Health Experts','funders-%26-advocates':'Healthcare Organizations','ecosystem':'Ecosystem','about':'About'}
 images={'home':'cognitive-wellness-extended','about':'building-connections','ecosystem':'collaborative-intelligence','researchers-%26-innovators':'scientific-discovery','mental-health-experts':'human-centered-care','funders-%26-advocates':'growth-and-vitality'}
+seo=json.loads((R/'seo.json').read_text())
+base_url=seo['base_url'].rstrip('/')
+if not re.fullmatch(r'https://[^/?#]+',base_url):raise ValueError('SEO base_url must be an HTTPS origin')
+manifest=json.loads((R/'image-manifest.json').read_text())
+write_css(D,manifest)
+shutil.copy2(A/'favicon-thin-s-v5.ico',D/'favicon.ico')
 E=html.escape
 routes={k:'/' if k=='home' else '/'+k for k in labels}
 def link(k):return routes[k]
@@ -13,12 +20,12 @@ def img(name,cls='',alt='',lazy=True):
  variants=f' data-art-light="/assets/{name}.png" data-art-dark="/assets/{name}-dark.png"' if name not in {'cognitive-wellness','cognitive-wellness-extended'} and (A/(name+'-dark.png')).exists() else ''
  if name=='cognitive-wellness-extended':variants=' data-art-light="/assets/cognitive-wellness-navy-nose.png" data-art-dark="/assets/shs-head-navy-nose.png"'
  if name=='human-centered-care':variants=' data-art-light="/assets/human-centered-care.png" data-art-dark="/assets/human-centered-care-orbs-dark.png"'
- if name=='collaborative-intelligence':variants=' data-art-light="/assets/collaborative-intelligence.png" data-art-dark="/assets/therapy-stained-glass-5609691de7-dark.png"'
- if name=='scientific-discovery':variants=' data-art-light="/assets/scientific-discovery.png" data-art-dark="/assets/microscope-4392701633-dark.png"'
+ if name=='collaborative-intelligence':variants=' data-art-light="/assets/collaborative-intelligence.png" data-art-dark="/assets/therapy-stained-glass-90d73d1355-dark.png"'
+ if name=='scientific-discovery':variants=' data-art-light="/assets/scientific-discovery.png" data-art-dark="/assets/microscope-ba66d3b6cc-dark.png"'
  if name=='building-connections':
-  variants=' data-art-light="/assets/bridge-f06858bd7a.png" data-art-dark="/assets/bridge-f06858bd7a.png"'
-  name='bridge-f06858bd7a'
- if name=='growth-and-vitality':variants=' data-art-light="/assets/growth-and-vitality.png" data-art-dark="/assets/tree-a57498d3bc-dark.png"'
+  variants=' data-art-light="/assets/bridge-328cf03bf9.png" data-art-dark="/assets/bridge-328cf03bf9.png"'
+  name='bridge-328cf03bf9'
+ if name=='growth-and-vitality':variants=' data-art-light="/assets/growth-and-vitality.png" data-art-dark="/assets/tree-bae87afa93-dark.png"'
  if name=='logo':variants=' data-art-light="/assets/logo.png" data-art-dark="/assets/logo-reverse-horizontal.svg"'
  if name=='cognitive-wellness-extended':name='shs-head-navy-nose'
  initial_src=re.search(r'data-art-dark="([^"]+)"',variants).group(1) if variants else '/assets/'+name+'.png'
@@ -114,17 +121,39 @@ for key,blocks in content.items():
  if key=='ecosystem':body+='<div class="ecosystem-contact wrap"><a class="button" href="mailto:mary@sparkshealthcaresolutions.com">Learn more about PM4MH</a></div>'
  footer='<footer><div class="wrap footer-grid"><div>'+img('logo',cls='footer-logo',alt='Sparks Healthcare Solutions')+'<p>When science embraces real life,<br>healing begins.</p></div><div><h3>Explore</h3>'+a('home')+a('ecosystem')+a('about')+'</div><div><h3>Our partners</h3>'+''.join(a(k) for k in list(labels)[1:4])+'</div><div><h3>Let’s connect</h3><a href="mailto:info@sparkshealthcaresolutions.com">info@sparkshealthcaresolutions.com</a></div></div><div class="wrap footer-bottom">© 2026 Sparks Healthcare Solutions, LLC. All rights reserved.</div></footer>'
  page='<!doctype html><html lang="en" data-design-layout="atelier" data-design-palette="dark" data-design-font="manrope"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(labels[key])+' | Sparks Healthcare Solutions</title><meta name="description" content="'+E(next(v for t,v in intro if t=='p'))+'"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body data-page="'+key+'"><a class="skip" href="#main">Skip to content</a><header><div class="wrap header-inner">'+nav+'</div></header><main id="main" tabindex="-1">'+hero+body+'</main>'+footer+'</body></html>'
- base_url='https://shs-website-drab.vercel.app'
- social_title='Making Precision Medicine Work for Mental Health' if key=='home' else labels[key]+' | Sparks Healthcare Solutions'
- description=next(v for t,v in intro if t=='p')
- metadata='<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-circle-v2.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-circle-v2.png">'
- for name,value in [('og:type','website'),('og:site_name','Sparks Healthcare Solutions'),('og:title',social_title),('og:description',description),('og:url',base_url+routes[key]),('og:image',base_url+'/assets/social-card-v4.png'),('og:image:width','1200'),('og:image:height','630'),('og:image:alt','Making Precision Medicine Work for Mental Health — Sparks Healthcare Solutions')]:
+ override=seo.get('pages',{}).get(key,{})
+ title=override.get('title',next(v for t,v in intro if t=='h1')+' | '+seo['site_name'])
+ social_title=override.get('social_title',next(v for t,v in intro if t=='h1') if key=='home' else title)
+ description=override.get('description',next(v for t,v in intro if t=='p'))
+ canonical=base_url+routes[key]
+ image=override.get('social_image',seo['social_image'])
+ image_url=image if image.startswith('https://') else base_url+image
+ image_alt=override.get('social_image_alt',seo['social_image_alt'])
+ page=re.sub(r'<title>.*?</title>',lambda _: '<title>'+E(title)+'</title>',page,count=1)
+ page=re.sub(r'<meta name="description" content="[^"]*">',lambda _: '<meta name="description" content="'+E(description)+'">',page,count=1)
+ metadata='<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-thin-s-v5-32.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-thin-s-v5-180.png">'
+ metadata+='<link rel="icon" type="image/svg+xml" sizes="any" href="/assets/favicon-thin-s-v5.svg"><link rel="shortcut icon" href="/favicon.ico">'
+ metadata+='<link rel="canonical" href="'+E(canonical)+'">'
+ for name,value in [('og:type','website'),('og:site_name',seo['site_name']),('og:title',social_title),('og:description',description),('og:url',canonical),('og:image',image_url),('og:image:width',str(override.get('social_image_width',seo['social_image_width']))),('og:image:height',str(override.get('social_image_height',seo['social_image_height']))),('og:image:alt',image_alt)]:
   metadata+='<meta property="'+name+'" content="'+E(value)+'">'
- for name,value in [('twitter:card','summary_large_image'),('twitter:title',social_title),('twitter:description',description),('twitter:image',base_url+'/assets/social-card-v4.png')]:
+ for name,value in [('twitter:card','summary_large_image'),('twitter:title',social_title),('twitter:description',description),('twitter:image',image_url),('twitter:image:alt',image_alt)]:
   metadata+='<meta name="'+name+'" content="'+E(value)+'">'
- page=page.replace('</head>',metadata+'</head>')
- for asset in ['style.css','app.js']:
+ page=enhance(page,manifest)
+ page=page.replace('</head>',metadata+'<link rel="stylesheet" href="/font-options.css"><link rel="stylesheet" href="/responsive-art.css"></head>')
+ for asset in ['style.css','app.js','font-options.css','responsive-art.css']:
   version=hashlib.sha256((D/asset).read_bytes()).hexdigest()[:12]
   page=page.replace('/'+asset+'"','/'+asset+'?v='+version+'"')
  target=D/('index.html' if key=='home' else key.replace('%26','&')+'.html');target.write_text(page)
-print('Built six pages with source section order preserved.')
+# Reuse the last rendered shell so the error page has the same theme and navigation.
+not_found=re.sub(r'<main\b.*?</main>', '<main id="main" tabindex="-1" class="wrap" style="padding:100px 0;min-height:60vh"><p class="eyebrow">404</p><h1>Page Not Found</h1><p>The page may have moved or the link may be out of date.</p><p><a class="button" href="/">Back to Home</a></p></main>', page, flags=re.S)
+not_found=re.sub(r'<title>.*?</title>', '<title>Page Not Found | Sparks Healthcare Solutions</title>', not_found)
+not_found=re.sub(r'<link rel="canonical"[^>]*>', '', not_found)
+not_found=not_found.replace('</head>','<meta name="robots" content="noindex"></head>')
+(D/'404.html').write_text(not_found)
+# Derive discovery files from the same routes as rendered pages. Do not invent lastmod dates.
+sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+sitemap+=''.join('  <url><loc>'+E(base_url+routes[key])+'</loc></url>\n' for key in content)
+sitemap+='</urlset>\n'
+(D/'sitemap.xml').write_text(sitemap)
+(D/'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: '+base_url+'/sitemap.xml\n')
+print('Built pages, metadata, canonical URLs, sitemap.xml, and robots.txt.')

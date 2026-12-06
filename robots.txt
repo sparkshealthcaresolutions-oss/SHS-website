@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shs-website-drab.vercel.app/sitemap.xml

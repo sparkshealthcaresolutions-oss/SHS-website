@@ -1,3 +1,22 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "buildCommand": "python3 build.py && python3 check_site.py && python3 package_site.py",
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/mental-health",
+      "destination": "/mental-health-experts",
+      "permanent": true
+    },
+    {
+      "source": "/researchers-3",
+      "destination": "/researchers-%26-innovators",
+      "permanent": true
+    },
+    {
+      "source": "/healthcare-organizations",
+      "destination": "/funders-%26-advocates",
+      "permanent": true
+    }
+  ]
 }

@@ -12,7 +12,7 @@ def slug(s):return re.sub('[^a-z0-9]+','-',s.lower()).strip('-')
 def img(name,cls='',alt='',lazy=True):
  variants=f' data-art-light="/assets/{name}.png" data-art-dark="/assets/{name}-dark.png"' if name not in {'cognitive-wellness','cognitive-wellness-extended'} and (A/(name+'-dark.png')).exists() else ''
  if name=='cognitive-wellness-extended':variants=' data-art-light="/assets/cognitive-wellness-extended-background-removed.png" data-art-dark="/assets/shs-head-approved.png"'
- if name=='human-centered-care':variants=' data-art-light="/assets/human-centered-care.png" data-art-dark="/assets/human-centered-care-refined-dark.png"'
+ if name=='human-centered-care':variants=' data-art-light="/assets/human-centered-care.png" data-art-dark="/assets/human-centered-care-orbs-dark.png"'
  if name=='collaborative-intelligence':variants=' data-art-light="/assets/collaborative-intelligence.png" data-art-dark="/assets/therapy-stained-glass-5609691de7-dark.png"'
  if name=='scientific-discovery':variants=' data-art-light="/assets/scientific-discovery.png" data-art-dark="/assets/microscope-4392701633-dark.png"'
  if name=='building-connections':
@@ -117,9 +117,9 @@ for key,blocks in content.items():
  social_title='Making Precision Medicine Work for Mental Health' if key=='home' else labels[key]+' | Sparks Healthcare Solutions'
  description=next(v for t,v in intro if t=='p')
  metadata='<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">'
- for name,value in [('og:type','website'),('og:site_name','Sparks Healthcare Solutions'),('og:title',social_title),('og:description',description),('og:url',base_url+routes[key]),('og:image',base_url+'/assets/social-card-v2.png'),('og:image:width','1200'),('og:image:height','630'),('og:image:alt','Making Precision Medicine Work for Mental Health — Sparks Healthcare Solutions')]:
+ for name,value in [('og:type','website'),('og:site_name','Sparks Healthcare Solutions'),('og:title',social_title),('og:description',description),('og:url',base_url+routes[key]),('og:image',base_url+'/assets/social-card-v3.png'),('og:image:width','1200'),('og:image:height','630'),('og:image:alt','Making Precision Medicine Work for Mental Health — Sparks Healthcare Solutions')]:
   metadata+='<meta property="'+name+'" content="'+E(value)+'">'
- for name,value in [('twitter:card','summary_large_image'),('twitter:title',social_title),('twitter:description',description),('twitter:image',base_url+'/assets/social-card-v2.png')]:
+ for name,value in [('twitter:card','summary_large_image'),('twitter:title',social_title),('twitter:description',description),('twitter:image',base_url+'/assets/social-card-v3.png')]:
   metadata+='<meta name="'+name+'" content="'+E(value)+'">'
  page=page.replace('</head>',metadata+'</head>')
  for asset in ['style.css','app.js']:

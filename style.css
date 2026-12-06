@@ -437,3 +437,17 @@ html[data-design-palette="gold"] :focus-visible{outline-color:#1b3b73}
 
 /* The keyboard skip link keeps high contrast in either theme. */
 html[data-design-palette] body a.skip:is(:link,:visited,:hover,:focus){color:#0d2347;background:#fff}
+
+/* Balance visible hero artwork, accounting for transparent canvas margins. */
+html[data-design-layout] body:is([data-page="ecosystem"],[data-page="funders-%26-advocates"],[data-page="mental-health-experts"]) .inner-hero .hero-art{padding:0;width:100%;max-width:480px;justify-self:center;align-self:center;aspect-ratio:1;overflow:visible}
+html[data-design-layout] body:is([data-page="ecosystem"],[data-page="funders-%26-advocates"],[data-page="mental-health-experts"]) .inner-hero .hero-art img{width:100%;height:auto;max-height:none;transform:scale(var(--hero-art-scale));transform-origin:center}
+body[data-page="ecosystem"]{--hero-art-scale:1.24}
+body[data-page="funders-%26-advocates"]{--hero-art-scale:1.20}
+body[data-page="mental-health-experts"]{--hero-art-scale:.94}
+html[data-design-palette="dark"] body[data-page="ecosystem"]{--hero-art-scale:.97}
+html[data-design-palette="dark"] body[data-page="funders-%26-advocates"]{--hero-art-scale:1.04}
+/* Text-only partner entries have no illustration column. */
+html[data-design-layout="atelier"] #who-we-work-with .content-item:not(:has(.partner-art)){display:block}
+@media(max-width:760px){
+ html[data-design-layout] body:is([data-page="ecosystem"],[data-page="funders-%26-advocates"],[data-page="mental-health-experts"]) .inner-hero .hero-art{width:90%;max-width:340px;margin:15px 0}
+}

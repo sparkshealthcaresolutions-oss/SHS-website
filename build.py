@@ -11,7 +11,7 @@ def a(k):return f'<a href="{link(k)}">{E(labels[k])}</a>'
 def slug(s):return re.sub('[^a-z0-9]+','-',s.lower()).strip('-')
 def img(name,cls='',alt='',lazy=True):
  variants=f' data-art-light="/assets/{name}.png" data-art-dark="/assets/{name}-dark.png"' if name not in {'cognitive-wellness','cognitive-wellness-extended'} and (A/(name+'-dark.png')).exists() else ''
- if name=='cognitive-wellness-extended':variants=' data-art-light="/assets/cognitive-wellness-extended-background-removed.png" data-art-dark="/assets/shs-head-approved.png"'
+ if name=='cognitive-wellness-extended':variants=' data-art-light="/assets/cognitive-wellness-navy-nose.png" data-art-dark="/assets/shs-head-navy-nose.png"'
  if name=='human-centered-care':variants=' data-art-light="/assets/human-centered-care.png" data-art-dark="/assets/human-centered-care-orbs-dark.png"'
  if name=='collaborative-intelligence':variants=' data-art-light="/assets/collaborative-intelligence.png" data-art-dark="/assets/therapy-stained-glass-5609691de7-dark.png"'
  if name=='scientific-discovery':variants=' data-art-light="/assets/scientific-discovery.png" data-art-dark="/assets/microscope-4392701633-dark.png"'
@@ -20,7 +20,7 @@ def img(name,cls='',alt='',lazy=True):
   name='bridge-f06858bd7a'
  if name=='growth-and-vitality':variants=' data-art-light="/assets/growth-and-vitality.png" data-art-dark="/assets/tree-a57498d3bc-dark.png"'
  if name=='logo':variants=' data-art-light="/assets/logo.png" data-art-dark="/assets/logo-reverse-horizontal.svg"'
- if name=='cognitive-wellness-extended':name='shs-head-approved'
+ if name=='cognitive-wellness-extended':name='shs-head-navy-nose'
  initial_src=re.search(r'data-art-dark="([^"]+)"',variants).group(1) if variants else '/assets/'+name+'.png'
  return f'<img{variants} class="{cls}" src="{initial_src}" alt="{E(alt)}" '+('loading="lazy"' if lazy else 'fetchpriority="high"')+'>'
 def paras(blocks):return ''.join(f'<{"h3" if t=="h4" else t}>{E(v)}</{"h3" if t=="h4" else t}>' for t,v in blocks)
@@ -117,7 +117,7 @@ for key,blocks in content.items():
  base_url='https://shs-website-drab.vercel.app'
  social_title='Making Precision Medicine Work for Mental Health' if key=='home' else labels[key]+' | Sparks Healthcare Solutions'
  description=next(v for t,v in intro if t=='p')
- metadata='<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">'
+ metadata='<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-circle-v2.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-circle-v2.png">'
  for name,value in [('og:type','website'),('og:site_name','Sparks Healthcare Solutions'),('og:title',social_title),('og:description',description),('og:url',base_url+routes[key]),('og:image',base_url+'/assets/social-card-v3.png'),('og:image:width','1200'),('og:image:height','630'),('og:image:alt','Making Precision Medicine Work for Mental Health — Sparks Healthcare Solutions')]:
   metadata+='<meta property="'+name+'" content="'+E(value)+'">'
  for name,value in [('twitter:card','summary_large_image'),('twitter:title',social_title),('twitter:description',description),('twitter:image',base_url+'/assets/social-card-v3.png')]:

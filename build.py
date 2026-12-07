@@ -136,7 +136,8 @@ for key,blocks in content.items():
    elif "ecosystem" in content:body+='<a class="text-link" href="/ecosystem">Explore the ecosystem</a>'
    body+='</div></div>'
   else:
-   body+=f'<div class="section-heading"><div><span class="gold-rule"></span><h2>{E(heading)}</h2></div><div class="section-intro">'+paras(opening)+'</div></div>'
+   heading_html=E(heading).replace("Mental Health Experts", '<span class="keep-together">Mental Health Experts</span>')
+   body+=f'<div class="section-heading"><div><span class="gold-rule"></span><h2>{heading_html}</h2></div><div class="section-intro">'+paras(opening)+'</div></div>'
    if groups:
     layout='three' if len(groups)==3 else 'two' if len(groups)==2 else 'rows'
     if heading in {'Meet the Team','Leadership','Collaborators'}:layout='team'

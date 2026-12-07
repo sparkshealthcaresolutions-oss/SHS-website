@@ -480,3 +480,7 @@ html[data-design-layout] body[data-page] [data-surface="dark"] a:not(.button):ho
 /* Consistent horizontal dividers above content blocks. */
 html[data-design-layout] body[data-page] .content-grid .content-item,
 html[data-design-layout] body[data-page] #who-we-work-with .content-item{border-top:2px solid var(--line);border-left:0;border-right:0}
+
+/* Keep the audience name together in the support heading. */
+#how-we-support-mental-health-experts .keep-together{display:inline-block;white-space:nowrap}
+@media(max-width:600px){html[data-design-layout="atelier"] #how-we-support-mental-health-experts h2{font-size:clamp(23px,6vw,34px)}}

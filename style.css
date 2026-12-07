@@ -341,7 +341,7 @@ html[data-design-layout="atelier"] body[data-page="home"] .home-hero{padding-top
 html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-statement{width:52%;max-width:680px;margin:24px auto 0;text-align:center;align-self:center}
 html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-deck{margin-top:24px;font-size:20px}
 html[data-design-layout="atelier"] body[data-page="home"] .home-services .content-grid.three{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;border-bottom:0}
-html[data-design-layout="atelier"] body[data-page="home"] .home-services .content-item{display:block;padding:24px 0 0}
+html[data-design-layout="atelier"] body[data-page="home"] .home-services .content-item{display:block;padding:24px 0 0;border-right:0}
 html[data-design-palette="dark"] body[data-page="home"] .home-feature:nth-of-type(even){background:#142e4c}
 @media(min-width:1001px){html[data-design-layout="classic"] body[data-page="home"] .home-hero h1{font-size:clamp(48px,4.5vw,70px)}}
 @media(max-width:760px){
@@ -476,3 +476,7 @@ html[data-design-layout] body[data-page] [data-surface="dark"] a:not(.button):ho
 @media(max-width:1200px){.dropdown div{position:static;width:100%;border:0;box-shadow:none;padding:10px 0 0 15px}}
 
 .pm4mh-contact{margin-top:24px}
+
+/* Consistent horizontal dividers above content blocks. */
+html[data-design-layout] body[data-page] .content-grid .content-item,
+html[data-design-layout] body[data-page] #who-we-work-with .content-item{border-top:2px solid var(--line);border-left:0;border-right:0}

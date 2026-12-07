@@ -335,7 +335,7 @@ body[data-page="home"] .home-services .content-item h3{margin-bottom:18px}
 body[data-page="home"] .home-feature:nth-of-type(even){background:var(--pale)}
 body[data-page="home"] .home-partners h2{margin-bottom:32px}
 .partner-links{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.partner-links .partner-link{justify-content:space-between;gap:20px;text-align:left;font-size:18px;padding:22px 24px}
+.partner-links .partner-link{justify-content:center;gap:20px;text-align:center;font-size:18px;padding:22px 24px}
 .home-vision h2{margin-bottom:28px}
 html[data-design-layout="atelier"] body[data-page="home"] .home-hero{padding-top:40px;padding-bottom:44px;min-height:0}
 html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-statement{width:52%;max-width:680px;margin:24px auto 0;text-align:center;align-self:center}

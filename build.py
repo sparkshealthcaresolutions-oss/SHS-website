@@ -80,10 +80,10 @@ def render_home_sections(sections):
    out+=f'<section class="contact-section home-vision" id="{sid}"><div class="wrap contact-inner"><h2>{E(heading)}</h2>'+paras([(t,v) for t,v in bs if t=='p'])
    cta=next(v for t,v in bs if t=='cta')
    out+=f'<a class="button light" href="mailto:info@sparkshealthcaresolutions.com">{E(cta)}</a></div></section>'
-  elif heading=='Who We Work With':
+  elif heading=='Explore more':
    names=[v for t,v in bs if t=='h4']
    out+=f'<section class="section home-partners" id="{sid}"><div class="wrap"><span class="gold-rule"></span><h2>{E(heading)}</h2><div class="partner-links">'
-   out+=''.join(f'<a class="button partner-link" href="/{route}">{E(name)}<span aria-hidden="true">↗</span></a>' for name,route in zip(names,partner_routes))
+   out+=''.join(f'<a class="button partner-link" href="/{route}">{E(name)}</a>' for name,route in zip(names,partner_routes))
    out+='</div></div></section>'
   elif heading=='What We Do':
    introduction=[];groups=[]

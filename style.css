@@ -494,3 +494,11 @@ html[data-design-layout] body[data-page="about"] .inner-hero p:not(.eyebrow){max
 @media(max-width:760px){html[data-design-layout] body[data-page="about"] .inner-hero{padding:48px 0}}
 
 html[data-design-layout] body[data-page="about"] [data-surface="dark"] h1{color:#f1f7fc}
+
+/* Compact stacked brand anchors the right side of the footer. */
+html[data-design-layout] body[data-page] .footer-grid{grid-template-columns:.6fr 1.3fr 1.8fr 1.1fr;gap:32px}
+html[data-design-layout] body[data-page] .footer-grid>div:first-child{order:4;text-align:right}
+html[data-design-layout] body[data-page] .footer-logo{width:140px;height:auto;margin:0 0 18px auto;mix-blend-mode:normal}
+html[data-design-layout] body[data-page] .footer-grid>div:first-child p{font-size:13px}
+@media(max-width:1000px){html[data-design-layout] body[data-page] .footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){html[data-design-layout] body[data-page] .footer-grid>div:first-child{grid-column:1/-1}}

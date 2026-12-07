@@ -484,3 +484,13 @@ html[data-design-layout] body[data-page] #who-we-work-with .content-item{border-
 /* Keep the audience name together in the support heading. */
 #how-we-support-mental-health-experts .keep-together{display:inline-block;white-space:nowrap}
 @media(max-width:600px){html[data-design-layout="atelier"] #how-we-support-mental-health-experts h2{font-size:clamp(23px,6vw,34px)}}
+
+/* Center the About introduction to match the vision section. */
+html[data-design-layout] body[data-page="about"] .inner-hero{display:block;text-align:center;width:100%;min-height:0;padding:80px 0}
+html[data-design-layout] body[data-page="about"] .inner-hero .hero-copy{width:calc(100% - 40px);max-width:900px;margin-inline:auto}
+html[data-design-layout] body[data-page="about"] .inner-hero .hero-art{display:none}
+html[data-design-layout] body[data-page="about"] .inner-hero h1{margin-bottom:32px}
+html[data-design-layout] body[data-page="about"] .inner-hero p:not(.eyebrow){max-width:760px;margin-inline:auto}
+@media(max-width:760px){html[data-design-layout] body[data-page="about"] .inner-hero{padding:48px 0}}
+
+html[data-design-layout] body[data-page="about"] [data-surface="dark"] h1{color:#f1f7fc}

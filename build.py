@@ -52,6 +52,7 @@ def page_surfaces(page, key):
    else:
     section_index+=1
     if key=='home':surface='dark' if sid and sid.group(1) in dark_ids else 'light'
+    elif key=='about':surface='dark' if section_index%2==0 or 'contact-section' in value else 'light'
     else:surface='dark' if section_index%2 or 'contact-section' in value else 'light'
    surfaces.append(surface)
    value=value.replace('<section','<section data-surface="'+surface+'"',1)

@@ -142,11 +142,11 @@ for key,blocks in content.items():
      display_name=E(name).replace(' / BØLT, ', ' / BØLT<br>') if key=='about' and name.startswith('Ellie Volckhausen') else E(name)
      body+=f'<h3>{display_name}</h3>'+description
      if partner:body+=f'<a class="text-link" href="{list(routes.values())[j+1]}">Explore partnership</a>'
+     if key=='ecosystem' and name=='PM4MH':body+='<a class="button pm4mh-contact" href="mailto:mary@sparkshealthcaresolutions.com">Learn more about PM4MH</a>'
      body+='</article>'
     body+='</div>'
    elif opening:pass
   body+='</div></section>'
- if key=='ecosystem':body+='<div class="ecosystem-contact wrap"><a class="button" href="mailto:mary@sparkshealthcaresolutions.com">Learn more about PM4MH</a></div>'
  footer='<footer><div class="wrap footer-grid"><div>'+img('logo',cls='footer-logo',alt='Sparks Healthcare Solutions')+'<p>When science embraces real life,<br>healing begins.</p></div><div><h3>Explore</h3>'+a('home')+a('ecosystem')+a('about')+'</div><div><h3>Our partners</h3>'+''.join(a(k) for k in list(labels)[1:4])+'</div><div><h3>Let’s connect</h3><a href="mailto:info@sparkshealthcaresolutions.com">info@sparkshealthcaresolutions.com</a></div></div><div class="wrap footer-bottom">© 2026 Sparks Healthcare Solutions, LLC. All rights reserved.</div></footer>'
  page='<!doctype html><html lang="en" data-design-layout="atelier" data-design-palette="dark" data-design-font="manrope"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(labels[key])+' | Sparks Healthcare Solutions</title><meta name="description" content="'+E(next(v for t,v in intro if t=='p'))+'"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body data-page="'+key+'"><a class="skip" href="#main">Skip to content</a><header><div class="wrap header-inner">'+nav+'</div></header><main id="main" tabindex="-1">'+hero+body+'</main>'+footer+'</body></html>'
  override=seo.get('pages',{}).get(key,{})

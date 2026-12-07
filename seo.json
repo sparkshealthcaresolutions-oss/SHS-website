@@ -1,9 +1,13 @@
 {
   "base_url": "https://shs-website-drab.vercel.app",
   "site_name": "Sparks Healthcare Solutions",
-  "social_image": "/assets/social-card-light-v5.png",
+  "social_image": "/assets/social-card-light-v7.png",
   "social_image_alt": "Making Precision Medicine Work for Mental Health \u2014 Sparks Healthcare Solutions",
   "social_image_width": 1200,
   "social_image_height": 630,
-  "pages": {}
+  "pages": {
+    "home": {
+      "social_title": "Science + Care + Lived Experience"
+    }
+  }
 }

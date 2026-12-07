@@ -28,6 +28,9 @@ content=json.loads((root/'content.json').read_text())
 base=seo['base_url'].rstrip('/')
 urls=[]; titles=[]
 for key in content:
+    if key in seo.get("hidden_pages",[]):
+        assert not (root/(unquote(key)+".html")).exists(), "Hidden page remains public"
+        continue
     path=root/('index.html' if key=='home' else unquote(key)+'.html')
     head=Head(); head.feed(path.read_text())
     url=base+('/' if key=='home' else '/'+key)

@@ -6,6 +6,13 @@ content=json.loads((R/'content.json').read_text())
 labels={'home':'Home','researchers-%26-innovators':'Researchers & Innovators','mental-health-experts':'Mental Health Experts','funders-%26-advocates':'Stakeholder Organizations','ecosystem':'Ecosystem','about':'About'}
 images={'home':'cognitive-wellness-extended','about':'building-connections','ecosystem':'collaborative-intelligence','researchers-%26-innovators':'scientific-discovery','mental-health-experts':'human-centered-care','funders-%26-advocates':'growth-and-vitality'}
 seo=json.loads((R/'seo.json').read_text())
+# Keep hidden content in the source, but remove it from public output.
+for hidden in seo.get('hidden_pages',[]):
+ content.pop(hidden,None)
+ hidden_file=D/(hidden.replace('%26','&')+'.html')
+ hidden_file.unlink(missing_ok=True)
+ hidden_index=D/hidden.replace('%26','&')/'index.html'
+ hidden_index.unlink(missing_ok=True)
 base_url=seo['base_url'].rstrip('/')
 if not re.fullmatch(r'https://[^/?#]+',base_url):raise ValueError('SEO base_url must be an HTTPS origin')
 manifest=json.loads((R/'image-manifest.json').read_text())
@@ -92,7 +99,7 @@ def render_home_sections(sections):
    if eyebrow:out+=f'<p class="eyebrow">{E(eyebrow)}</p>'
    out+=f'<h2>{E(heading)}</h2>'+paras([(t,v) for t,v in bs if t=='p'])+'</div></div></section>'
  return out
-nav='<a href="/" class="brand" aria-label="Sparks Healthcare Solutions home"><img data-art-light="/assets/logo.png" data-art-dark="/assets/logo-reverse-horizontal.svg" src="/assets/logo-reverse-horizontal.svg" alt="Sparks Healthcare Solutions" width="250" height="87"></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation">'+a('home')+'<details class="dropdown"><summary>Who We Work With</summary><div>'+''.join(a(k) for k in list(labels)[1:4])+'</div></details>'+a('ecosystem')+a('about')+'<a class="button small" href="mailto:info@sparkshealthcaresolutions.com">Get in Touch</a></nav>'
+nav='<a href="/" class="brand" aria-label="Sparks Healthcare Solutions home"><img data-art-light="/assets/logo.png" data-art-dark="/assets/logo-reverse-horizontal.svg" src="/assets/logo-reverse-horizontal.svg" alt="Sparks Healthcare Solutions" width="250" height="87"></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation">'+a('home')+'<details class="dropdown"><summary>Who We Work With</summary><div>'+''.join(a(k) for k in list(labels)[1:4])+'</div></details>'+a('about')+'<a class="button small" href="mailto:info@sparkshealthcaresolutions.com">Get in Touch</a></nav>'
 for key,blocks in content.items():
  sections=[];intro=[]
  for t,v in blocks:
@@ -125,7 +132,9 @@ for key,blocks in content.items():
   if split:
    illustration='holistic-integration' if idx==1 else 'collaborative-intelligence'
    body+='<div class="feature-split">'+img(illustration,alt='',cls='feature-art')+'<div><p class="eyebrow">'+('A MORE CONNECTED PERSPECTIVE' if idx==1 else 'DISCOVERY THROUGH CONNECTION')+f'</p><h2>{E(heading)}</h2>'+paras(bs)
-   body+=f'<a class="text-link" href="/{"about" if idx==1 else "ecosystem"}">{"Learn more about our approach" if idx==1 else "Explore the ecosystem"}</a></div></div>'
+   if idx==1:body+='<a class="text-link" href="/about">Learn more about our approach</a>'
+   elif "ecosystem" in content:body+='<a class="text-link" href="/ecosystem">Explore the ecosystem</a>'
+   body+='</div></div>'
   else:
    body+=f'<div class="section-heading"><div><span class="gold-rule"></span><h2>{E(heading)}</h2></div><div class="section-intro">'+paras(opening)+'</div></div>'
    if groups:
@@ -147,7 +156,7 @@ for key,blocks in content.items():
     body+='</div>'
    elif opening:pass
   body+='</div></section>'
- footer='<footer><div class="wrap footer-grid"><div>'+img('logo',cls='footer-logo',alt='Sparks Healthcare Solutions')+'<p>When science embraces real life,<br>healing begins.</p></div><div><h3>Explore</h3>'+a('home')+a('ecosystem')+a('about')+'</div><div><h3>Our partners</h3>'+''.join(a(k) for k in list(labels)[1:4])+'</div><div><h3>Let’s connect</h3><a href="mailto:info@sparkshealthcaresolutions.com">info@sparkshealthcaresolutions.com</a></div></div><div class="wrap footer-bottom">© 2026 Sparks Healthcare Solutions, LLC. All rights reserved.</div></footer>'
+ footer='<footer><div class="wrap footer-grid"><div>'+img('logo',cls='footer-logo',alt='Sparks Healthcare Solutions')+'<p>When science embraces real life,<br>healing begins.</p></div><div><h3>Explore</h3>'+a('home')+a('about')+'</div><div><h3>Our partners</h3>'+''.join(a(k) for k in list(labels)[1:4])+'</div><div><h3>Let’s connect</h3><a href="mailto:info@sparkshealthcaresolutions.com">info@sparkshealthcaresolutions.com</a></div></div><div class="wrap footer-bottom">© 2026 Sparks Healthcare Solutions, LLC. All rights reserved.</div></footer>'
  page='<!doctype html><html lang="en" data-design-layout="atelier" data-design-palette="dark" data-design-font="manrope"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(labels[key])+' | Sparks Healthcare Solutions</title><meta name="description" content="'+E(next(v for t,v in intro if t=='p'))+'"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body data-page="'+key+'"><a class="skip" href="#main">Skip to content</a><header><div class="wrap header-inner">'+nav+'</div></header><main id="main" tabindex="-1">'+hero+body+'</main>'+footer+'</body></html>'
  override=seo.get('pages',{}).get(key,{})
  title=override.get('title',next(v for t,v in intro if t=='h1')+' | '+seo['site_name'])

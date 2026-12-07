@@ -9,5 +9,8 @@
     "home": {
       "social_title": "Science + Care + Lived Experience"
     }
-  }
+  },
+  "hidden_pages": [
+    "ecosystem"
+  ]
 }

@@ -3,7 +3,7 @@ import json,shutil,html,re,hashlib
 from performance import enhance,write_css
 R=Path(__file__).resolve().parent;D=R;A=D/'assets'
 content=json.loads((R/'content.json').read_text())
-labels={'home':'Home','researchers-%26-innovators':'Researchers & Innovators','mental-health-experts':'Mental Health Experts','funders-%26-advocates':'Healthcare Organizations','ecosystem':'Ecosystem','about':'About'}
+labels={'home':'Home','researchers-%26-innovators':'Researchers & Innovators','mental-health-experts':'Mental Health Experts','funders-%26-advocates':'Stakeholder Organizations','ecosystem':'Ecosystem','about':'About'}
 images={'home':'cognitive-wellness-extended','about':'building-connections','ecosystem':'collaborative-intelligence','researchers-%26-innovators':'scientific-discovery','mental-health-experts':'human-centered-care','funders-%26-advocates':'growth-and-vitality'}
 seo=json.loads((R/'seo.json').read_text())
 base_url=seo['base_url'].rstrip('/')
@@ -31,6 +31,33 @@ def img(name,cls='',alt='',lazy=True):
  initial_src=re.search(r'data-art-dark="([^"]+)"',variants).group(1) if variants else '/assets/'+name+'.png'
  return f'<img{variants} class="{cls}" src="{initial_src}" alt="{E(alt)}" '+('loading="lazy"' if lazy else 'fetchpriority="high"')+'>'
 def paras(blocks):return ''.join(f'<{"h3" if t=="h4" else t}>{E(v)}</{"h3" if t=="h4" else t}>' for t,v in blocks)
+def page_surfaces(page, key):
+ # Section colors follow the content, independently of saved theme preferences.
+ dark_ids={'what-we-do','integrating-research-into-clinical-practice','our-vision'}
+ surfaces=[]
+ section_index=-1
+ def tag(match):
+  nonlocal section_index
+  value=match.group(0)
+  if value.startswith('<section'):
+   sid=re.search(r'id="([^"]+)"',value)
+   if surfaces:surface=surfaces[-1]
+   else:
+    section_index+=1
+    if key=='home':surface='dark' if sid and sid.group(1) in dark_ids else 'light'
+    else:surface='dark' if section_index%2 or 'contact-section' in value else 'light'
+   surfaces.append(surface)
+   value=value.replace('<section','<section data-surface="'+surface+'"',1)
+  elif value.startswith('</section'):
+   surfaces.pop()
+  elif value.startswith('<img'):
+   mode=surfaces[-1] if surfaces else 'light'
+   source=re.search(r'data-art-'+mode+r'="([^"]+)"',value)
+   if source:value=re.sub(r'(?<![\w-])src="[^"]*"','src="'+source.group(1)+'"',value)
+  return value
+ page=page.replace('data-design-palette="dark"','data-design-palette="gold"',1)
+ return re.sub(r'<section\b[^>]*>|</section>|<img\b[^>]*>',tag,page)
+
 def render_home_sections(sections):
  out=''
  illustrations={
@@ -65,7 +92,7 @@ def render_home_sections(sections):
    if eyebrow:out+=f'<p class="eyebrow">{E(eyebrow)}</p>'
    out+=f'<h2>{E(heading)}</h2>'+paras([(t,v) for t,v in bs if t=='p'])+'</div></div></section>'
  return out
-nav='<a href="/" class="brand" aria-label="Sparks Healthcare Solutions home"><img data-art-light="/assets/logo.png" data-art-dark="/assets/logo-reverse-horizontal.svg" src="/assets/logo-reverse-horizontal.svg" alt="Sparks Healthcare Solutions" width="250" height="87"></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation">'+a('home')+''.join(a(k) for k in list(labels)[1:4])+a('ecosystem')+a('about')+'<a class="button small" href="mailto:info@sparkshealthcaresolutions.com">Get in Touch</a></nav>'
+nav='<a href="/" class="brand" aria-label="Sparks Healthcare Solutions home"><img data-art-light="/assets/logo.png" data-art-dark="/assets/logo-reverse-horizontal.svg" src="/assets/logo-reverse-horizontal.svg" alt="Sparks Healthcare Solutions" width="250" height="87"></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation">'+a('home')+'<details class="dropdown"><summary>Who We Work With</summary><div>'+''.join(a(k) for k in list(labels)[1:4])+'</div></details>'+a('ecosystem')+a('about')+'<a class="button small" href="mailto:info@sparkshealthcaresolutions.com">Get in Touch</a></nav>'
 for key,blocks in content.items():
  sections=[];intro=[]
  for t,v in blocks:
@@ -78,19 +105,20 @@ for key,blocks in content.items():
  kicker='SCIENCE + CARE + LIVED EXPERIENCE' if key=='home' else labels[key].upper()
  hero=f'<section class="hero wrap {"home-hero" if key=="home" else "inner-hero"}"><div class="hero-copy"><p class="eyebrow">{E(kicker)}</p><h1>{titlehtml}</h1>'
  if key=='home':
-  hero+=f'<p class="hero-deck">{E(intro[1][1])}</p><section class="hero-statement" aria-label="Our work"><p>{E(intro[2][1])}</p></section>'
+  hero+=f'<p class="hero-deck">{E(intro[1][1])}</p>'
  else:hero+=paras(intro[1:])+f'<a class="text-link" href="#{slug(sections[0][0])}">Explore {E(labels[key].lower())}</a>'
  hero+='</div><div class="hero-art">'+img(images[key],alt='',lazy=False)+'</div></section>'
 
  body=render_home_sections(sections) if key=='home' else ''
  for idx,(heading,bs) in enumerate(sections if key!='home' else []):
-  sid=slug(heading);cta=heading.startswith(('Let’s',"Let's")); groups=[];opening=[]
+  sid=slug(heading);cta=heading=='Advancing Discovery Together' or heading.startswith(('Let’s',"Let's")); groups=[];opening=[]
   for t,v in bs:
    if t=='h4':groups.append([v,[]])
    elif groups:groups[-1][1].append((t,v))
    else:opening.append((t,v))
   if cta:
-   body+=f'<section class="contact-section" id="{sid}"><div class="wrap contact-inner"><p class="eyebrow">LET’S BUILD WHAT COMES NEXT</p><h2>{E(heading)}</h2>'+paras(bs)+'<a class="button light" href="mailto:info@sparkshealthcaresolutions.com">Start a collaboration</a><a class="email" href="mailto:info@sparkshealthcaresolutions.com">info@sparkshealthcaresolutions.com</a></div></section>';continue
+   cta_label=next((v for t,v in bs if t=='cta'),'Start a collaboration')
+   body+=f'<section class="contact-section" id="{sid}"><div class="wrap contact-inner"><h2>{E(heading)}</h2>'+paras([(t,v) for t,v in bs if t!='cta'])+f'<a class="button light" href="mailto:info@sparkshealthcaresolutions.com">{E(cta_label)}</a></div></section>';continue
   split=(not groups or len(groups)==1) and key=='home'
   style='soft' if idx%3==1 else ''
   body+=f'<section class="section {style}" id="{sid}"><div class="wrap">'
@@ -102,7 +130,7 @@ for key,blocks in content.items():
    body+=f'<div class="section-heading"><div><span class="gold-rule"></span><h2>{E(heading)}</h2></div><div class="section-intro">'+paras(opening)+'</div></div>'
    if groups:
     layout='three' if len(groups)==3 else 'two' if len(groups)==2 else 'rows'
-    if heading=='Meet the Team':layout='team'
+    if heading in {'Meet the Team','Leadership','Collaborators'}:layout='team'
     body+=f'<div class="content-grid {layout}">'
     for j,(name,ps) in enumerate(groups):
      partner=key=='home' and idx==2
@@ -138,6 +166,7 @@ for key,blocks in content.items():
   metadata+='<meta property="'+name+'" content="'+E(value)+'">'
  for name,value in [('twitter:card','summary_large_image'),('twitter:title',social_title),('twitter:description',description),('twitter:image',image_url),('twitter:image:alt',image_alt)]:
   metadata+='<meta name="'+name+'" content="'+E(value)+'">'
+ page=page_surfaces(page,key)
  page=enhance(page,manifest)
  page=page.replace('</head>',metadata+'<link rel="stylesheet" href="/font-options.css"><link rel="stylesheet" href="/responsive-art.css"></head>')
  for asset in ['style.css','app.js','font-options.css','responsive-art.css']:

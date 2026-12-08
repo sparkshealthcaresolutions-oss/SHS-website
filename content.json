@@ -14,11 +14,11 @@
     ],
     [
       "p",
-      "We specialize in strategic planning and research operations for precision medicine. Working with investigators, clinicians, and organizations, we help design scientifically rigorous, operationally feasible studies and provide the hands-on expertise needed to bring them to fruition."
+      "We specialize in strategic planning and research operations for precision medicine, bringing scientific and clinical expertise together to translate research opportunities into actionable studies."
     ],
     [
       "h4",
-      "Strategic Study Design"
+      "Study Design"
     ],
     [
       "p",
@@ -46,7 +46,7 @@
     ],
     [
       "eyebrow",
-      "A MORE CONNECTED PERSPECTIVE"
+      "THE CHALLENGE"
     ],
     [
       "p",
@@ -62,7 +62,7 @@
     ],
     [
       "h2",
-      "Integrating Research into Clinical Practice"
+      "Integrating Discovery with Mental Health Care"
     ],
     [
       "p",
@@ -124,6 +124,26 @@
     ],
     [
       "h2",
+      "Understanding Neuropsychiatric Symptoms Across Disease Boundaries"
+    ],
+    [
+      "p",
+      "Neuropsychiatric symptoms do not exist in isolation. They can reflect complex interactions among neurological, immune, metabolic, and other biological systems, influenced by genetic, developmental, and environmental factors."
+    ],
+    [
+      "p",
+      "Advances in neuroimmunology and other scientific disciplines are challenging the long-standing separation between mental and physical illness and creating opportunities to investigate shared biological mechanisms across traditionally distinct diagnostic categories."
+    ],
+    [
+      "p",
+      "We are especially grateful to the PANS/PANDAS community, whose advocacy and lived experience have helped bring greater attention to the role of immune dysfunction, infection, and inflammation in neuropsychiatric illness."
+    ],
+    [
+      "p",
+      "From neurodevelopmental conditions in childhood to neurodegenerative diseases such as Alzheimer's and Parkinson's, the presence of neuropsychiatric symptoms across diverse illnesses underscores the importance of studying their underlying biological mechanisms across disease boundaries and throughout the lifespan."
+    ],
+    [
+      "h2",
       "Our Approach"
     ],
     [
@@ -165,26 +185,6 @@
     [
       "p",
       "We recognize that much of the information needed to understand complex illness resides outside traditional research settings. We work directly with clinical and scientific partners to develop practical, scientifically rigorous approaches to capturing this information within the environments where patients receive care and support."
-    ],
-    [
-      "h2",
-      "Understanding Neuropsychiatric Symptoms Across Disease Boundaries"
-    ],
-    [
-      "p",
-      "Neuropsychiatric symptoms do not exist in isolation. They can reflect complex interactions among neurological, immune, metabolic, and other biological systems, influenced by genetic, developmental, and environmental factors."
-    ],
-    [
-      "p",
-      "Advances in neuroimmunology and other scientific disciplines are challenging the long-standing separation between mental and physical illness and creating opportunities to investigate shared biological mechanisms across traditionally distinct diagnostic categories."
-    ],
-    [
-      "p",
-      "We are especially grateful to the PANS/PANDAS community, whose advocacy and lived experience have helped bring greater attention to the role of immune dysfunction, infection, and inflammation in neuropsychiatric illness."
-    ],
-    [
-      "p",
-      "From neurodevelopmental conditions in childhood to neurodegenerative diseases such as Alzheimer's and Parkinson's, the presence of neuropsychiatric symptoms across diverse illnesses underscores the importance of studying their underlying biological mechanisms across disease boundaries and throughout the lifespan."
     ],
     [
       "h2",
@@ -412,7 +412,7 @@
   "mental-health-experts": [
     [
       "h1",
-      "Ensuring Discovery Is Informed by Clinical Expertise"
+      "Incorporating Clinical Insights into Scientific Discovery"
     ],
     [
       "p",
@@ -428,7 +428,7 @@
     ],
     [
       "h4",
-      "Research Readiness and Operations"
+      "Research Readiness & Operations"
     ],
     [
       "p",
@@ -436,7 +436,7 @@
     ],
     [
       "h4",
-      "Clinical and Functional Characterization"
+      "Clinical & Functional Characterization"
     ],
     [
       "p",
@@ -444,7 +444,7 @@
     ],
     [
       "h4",
-      "Research Infrastructure and Data Collection"
+      "Research Infrastructure & Data Collection"
     ],
     [
       "p",
@@ -452,7 +452,7 @@
     ],
     [
       "h4",
-      "Scientific Partnerships and Shared Learning"
+      "Scientific Partnerships & Shared Learning"
     ],
     [
       "p",
@@ -484,7 +484,7 @@
     ],
     [
       "h4",
-      "Therapeutic Schools and Specialized Educational Programs"
+      "Therapeutic Schools & Specialized Educational Programs"
     ],
     [
       "p",
@@ -500,7 +500,7 @@
     ],
     [
       "h4",
-      "Health and Human Service Organizations"
+      "Health & Human Service Organizations"
     ],
     [
       "p",
@@ -516,7 +516,7 @@
     ],
     [
       "h4",
-      "Integrative and Functional Medicine Practices"
+      "Integrative & Functional Medicine Practices"
     ],
     [
       "p",
@@ -558,23 +558,31 @@
     ],
     [
       "p",
-      "We develop research frameworks that integrate molecular, clinical, and functional data to support the investigation of disease heterogeneity and underlying biological mechanisms."
+      "We help investigators identify and capture granular clinical and functional data that go beyond conventional diagnostic categories and the information routinely documented in electronic health records."
     ],
     [
       "h4",
-      "Research Infrastructure in Real-World Care Settings"
+      "Access to Underrepresented Patient Populations"
     ],
     [
       "p",
-      "We develop and implement operationally feasible research workflows that support biospecimen collection and longitudinal clinical and functional data capture within existing care environments, including the development of customized REDCap databases and data collection instruments."
+      "We facilitate access to patient populations that are difficult to reach through traditional research settings by establishing partnerships with clinical and community-based organizations."
     ],
     [
       "h4",
-      "Natural History and Longitudinal Cohort Studies"
+      "Research Protocols for Real-World Care Settings"
     ],
     [
       "p",
-      "We help investigators design studies that characterize the emergence, evolution, and variability of neuropsychiatric symptoms across complex illnesses and over time."
+      "We develop and implement study protocols for biospecimen collection and longitudinal data capture within existing care settings, integrating REDCap databases and customized data collection tools."
+    ],
+    [
+      "h4",
+      "Natural History & Longitudinal Cohort Studies"
+    ],
+    [
+      "p",
+      "We help investigators design studies that examine how neuropsychiatric symptoms emerge, evolve, wax and wane, affect daily functioning, and potentially resolve across patients and diseases over time."
     ],
     [
       "h4",
@@ -582,7 +590,7 @@
     ],
     [
       "p",
-      "We bring together expertise across scientific disciplines and clinical specialties, ensuring that both scientific and clinical insights inform research questions and study design."
+      "We bring scientific investigators and providers together across specialties, disciplines, and settings to develop research questions and design studies that draw on their collective expertise."
     ],
     [
       "h2",
@@ -590,15 +598,11 @@
     ],
     [
       "p",
-      "The environments best suited to molecular discovery are not necessarily those best suited to deep phenotypic characterization."
+      "The places where molecular discovery happens are not necessarily those best suited to deep phenotypic characterization."
     ],
     [
       "p",
-      "Patients experiencing neuropsychiatric symptoms often navigate fragmented care pathways across medical, educational, and community settings. It is frequently outside traditional academic medical centers that sustained, trusted relationships with patients and families enable a deeper understanding of illness, its evolution, and its impact on daily functioning."
-    ],
-    [
-      "p",
-      "By establishing research infrastructure within these environments and connecting them with established centers of scientific expertise, we create opportunities to integrate longitudinal clinical and functional observations with molecular data to investigate disease heterogeneity and underlying biological mechanisms."
+      "Patients experiencing neuropsychiatric symptoms often navigate fragmented care pathways across medical, mental health, and community settings. It is often outside traditional academic medical centers that sustained, trusted relationships with patients and families allow for a deeper understanding of illness."
     ],
     [
       "h2",
@@ -668,7 +672,7 @@
     ],
     [
       "h4",
-      "Strategic Planning and Alignment"
+      "Strategic Planning & Alignment"
     ],
     [
       "p",
@@ -676,7 +680,7 @@
     ],
     [
       "h4",
-      "Research Strategy and Program Development"
+      "Research Strategy & Program Development"
     ],
     [
       "p",
@@ -720,7 +724,7 @@
     ],
     [
       "h4",
-      "Patient Advocacy and Nonprofit Organizations"
+      "Patient Advocacy & Nonprofit Organizations"
     ],
     [
       "p",
@@ -744,7 +748,7 @@
     ],
     [
       "h4",
-      "Healthcare Organizations and Health Systems"
+      "Healthcare Organizations & Health Systems"
     ],
     [
       "p",
@@ -752,7 +756,7 @@
     ],
     [
       "h4",
-      "Employers and Payers"
+      "Employers & Payers"
     ],
     [
       "p",

@@ -362,8 +362,8 @@ html[data-design-palette="dark"] body[data-page="home"] .home-feature:nth-of-typ
  html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-art,
  html[data-design-layout="atelier"] body[data-page="home"] .home-hero:after{top:auto;bottom:0}
 }
-body[data-page="home"] .home-hero .hero-deck{font-size:clamp(20px,1.65vw,24px);line-height:1.5}
-html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-deck{font-size:clamp(20px,1.65vw,24px);line-height:1.5;max-width:760px}
+body[data-page="home"] .home-hero .hero-deck{font-size:clamp(18px,1.4vw,20px);line-height:1.5}
+html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-deck{font-size:clamp(18px,1.4vw,20px);line-height:1.5;max-width:760px}
 @media(max-width:760px){
  html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-deck{font-size:20px}
 }
@@ -443,7 +443,7 @@ html[data-design-layout] body:is([data-page="ecosystem"],[data-page="funders-%26
 html[data-design-layout] body:is([data-page="ecosystem"],[data-page="funders-%26-advocates"],[data-page="mental-health-experts"]) .inner-hero .hero-art img{width:100%;height:auto;max-height:none;transform:scale(var(--hero-art-scale));transform-origin:center}
 body[data-page="ecosystem"]{--hero-art-scale:1.24}
 body[data-page="funders-%26-advocates"]{--hero-art-scale:1.20}
-body[data-page="mental-health-experts"]{--hero-art-scale:.94}
+body[data-page="mental-health-experts"]{--hero-art-scale:1.20}
 html[data-design-palette="dark"] body[data-page="ecosystem"]{--hero-art-scale:.97}
 html[data-design-palette="dark"] body[data-page="funders-%26-advocates"]{--hero-art-scale:1.04}
 /* Text-only partner entries have no illustration column. */
@@ -502,3 +502,7 @@ html[data-design-layout] body[data-page] .footer-logo{width:98px;height:auto;mar
 html[data-design-layout] body[data-page] .footer-grid>div:first-child p{font-size:13px}
 @media(max-width:1000px){html[data-design-layout] body[data-page] .footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){html[data-design-layout] body[data-page] .footer-grid>div:first-child{grid-column:1/-1}}
+
+/* Smaller homepage introduction and balanced About illustration. */
+@media(max-width:760px){html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-deck{font-size:18px}}
+html[data-design-layout] body[data-page="about"] .about-illness .feature-art{max-height:460px;object-fit:contain;border-radius:0}

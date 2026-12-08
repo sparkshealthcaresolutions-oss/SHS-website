@@ -4,7 +4,7 @@ from performance import enhance,write_css
 R=Path(__file__).resolve().parent;D=R;A=D/'assets'
 content=json.loads((R/'content.json').read_text())
 labels={'home':'Home','researchers-%26-innovators':'Researchers & Innovators','mental-health-experts':'Mental Health Experts','funders-%26-advocates':'Stakeholder Organizations','ecosystem':'Ecosystem','about':'About'}
-images={'home':'cognitive-wellness-extended','about':'building-connections','ecosystem':'collaborative-intelligence','researchers-%26-innovators':'scientific-discovery','mental-health-experts':'human-centered-care','funders-%26-advocates':'growth-and-vitality'}
+images={'home':'cognitive-wellness-extended','about':'building-connections','ecosystem':'collaborative-intelligence','researchers-%26-innovators':'holistic-integration','mental-health-experts':'collaborative-intelligence','funders-%26-advocates':'growth-and-vitality'}
 seo=json.loads((R/'seo.json').read_text())
 # Keep hidden content in the source, but remove it from public output.
 for hidden in seo.get('hidden_pages',[]):
@@ -40,7 +40,7 @@ def img(name,cls='',alt='',lazy=True):
 def paras(blocks):return ''.join(f'<{"h3" if t=="h4" else t}>{E(v)}</{"h3" if t=="h4" else t}>' for t,v in blocks)
 def page_surfaces(page, key):
  # Section colors follow the content, independently of saved theme preferences.
- dark_ids={'what-we-do','integrating-research-into-clinical-practice','our-vision'}
+ dark_ids={'what-we-do','integrating-discovery-with-mental-health-care','our-vision'}
  surfaces=[]
  section_index=-1
  def tag(match):
@@ -69,8 +69,8 @@ def page_surfaces(page, key):
 def render_home_sections(sections):
  out=''
  illustrations={
-  'Advancing Biological Discovery in Mental Health':'holistic-integration',
-  'Integrating Research into Clinical Practice':'human-centered-care',
+  'Advancing Biological Discovery in Mental Health':'overcoming-challenges',
+  'Integrating Discovery with Mental Health Care':'community-garden',
   'Building a Precision Medicine Ecosystem for Mental Health':'collaborative-intelligence',
  }
  partner_routes=['researchers-%26-innovators','mental-health-experts','funders-%26-advocates']
@@ -114,7 +114,7 @@ for key,blocks in content.items():
  hero=f'<section class="hero wrap {"home-hero" if key=="home" else "inner-hero"}"><div class="hero-copy"><p class="eyebrow">{E(kicker)}</p><h1>{titlehtml}</h1>'
  if key=='home':
   hero+=f'<p class="hero-deck">{E(intro[1][1])}</p>'
- else:hero+=paras(intro[1:])+f'<a class="text-link" href="#{slug(sections[0][0])}">Explore {E(labels[key].lower())}</a>'
+ else:hero+=paras(intro[1:])
  hero+='</div><div class="hero-art">'+img(images[key],alt='',lazy=False)+'</div></section>'
 
  body=render_home_sections(sections) if key=='home' else ''
@@ -127,6 +127,9 @@ for key,blocks in content.items():
   if cta:
    cta_label=next((v for t,v in bs if t=='cta'),'Start a collaboration')
    body+=f'<section class="contact-section" id="{sid}"><div class="wrap contact-inner"><h2>{E(heading)}</h2>'+paras([(t,v) for t,v in bs if t!='cta'])+f'<a class="button light" href="mailto:info@sparkshealthcaresolutions.com">{E(cta_label)}</a></div></section>';continue
+  if key=='about' and heading=='Understanding Neuropsychiatric Symptoms Across Disease Boundaries':
+   body+=f'<section class="section about-illness" id="{sid}"><div class="wrap feature-split">'+img('human-centered-care',cls='feature-art',alt='')+'<div><p class="eyebrow">HOW WE THINK ABOUT ILLNESS</p>'+f'<h2>{E(heading)}</h2>'+paras(bs)+'</div></div></section>'
+   continue
   split=(not groups or len(groups)==1) and key=='home'
   style='soft' if idx%3==1 else ''
   body+=f'<section class="section {style}" id="{sid}"><div class="wrap">'
@@ -158,7 +161,7 @@ for key,blocks in content.items():
     body+='</div>'
    elif opening:pass
   body+='</div></section>'
- footer='<footer><div class="wrap footer-grid"><div>'+'<img class="footer-logo" src="/assets/footer-logo-stacked.svg" alt="Sparks Healthcare Solutions" width="140" height="122" loading="lazy">'+'<p>Making Precision Medicine<br>Work for Mental Health</p></div><div><h3>Explore</h3>'+a('home')+a('about')+'</div><div><h3>Our partners</h3>'+''.join(a(k) for k in list(labels)[1:4])+'</div><div><h3>Let’s connect</h3><a href="mailto:info@sparkshealthcaresolutions.com">info@sparkshealthcaresolutions.com</a></div></div><div class="wrap footer-bottom">© 2026 Sparks Healthcare Solutions, LLC. All rights reserved.</div></footer>'
+ footer='<footer><div class="wrap footer-grid"><div>'+'<img class="footer-logo" src="/assets/footer-logo-stacked.svg" alt="Sparks Healthcare Solutions" width="140" height="122" loading="lazy">'+'<p>Making Precision Medicine<br>Work for Mental Health</p></div><div><h3>Explore</h3>'+a('home')+a('about')+'</div><div><h3>Who We Work With</h3>'+''.join(a(k) for k in list(labels)[1:4])+'</div><div><h3>Let’s connect</h3><a href="mailto:info@sparkshealthcaresolutions.com">info@sparkshealthcaresolutions.com</a></div></div><div class="wrap footer-bottom">© 2026 Sparks Healthcare Solutions, LLC. All rights reserved.</div></footer>'
  page='<!doctype html><html lang="en" data-design-layout="atelier" data-design-palette="dark" data-design-font="manrope"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(labels[key])+' | Sparks Healthcare Solutions</title><meta name="description" content="'+E(next(v for t,v in intro if t=='p'))+'"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body data-page="'+key+'"><a class="skip" href="#main">Skip to content</a><header><div class="wrap header-inner">'+nav+'</div></header><main id="main" tabindex="-1">'+hero+body+'</main>'+footer+'</body></html>'
  override=seo.get('pages',{}).get(key,{})
  title=override.get('title',next(v for t,v in intro if t=='h1')+' | '+seo['site_name'])

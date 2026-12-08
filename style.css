@@ -506,3 +506,8 @@ html[data-design-layout] body[data-page] .footer-grid>div:first-child p{font-siz
 /* Smaller homepage introduction and balanced About illustration. */
 @media(max-width:760px){html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-deck{font-size:18px}}
 html[data-design-layout] body[data-page="about"] .about-illness .feature-art{max-height:460px;object-fit:contain;border-radius:0}
+
+/* Trim a little more neck from the mobile homepage illustration. */
+@media(max-width:760px){
+ html[data-design-layout="atelier"] body[data-page="home"] .home-hero .hero-art{clip-path:inset(0 0 28px 0);margin-bottom:-28px}
+}

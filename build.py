@@ -145,8 +145,12 @@ for key,blocks in content.items():
    if groups:
     layout='three' if len(groups)==3 else 'two' if len(groups)==2 else 'rows'
     if heading in {'Meet the Team','Leadership','Collaborators'}:layout='team'
+    approach_columns=key=='about' and heading=='Our Approach'
+    if approach_columns:layout='rows approach-columns'
     body+=f'<div class="content-grid {layout}">'
+    if approach_columns:body+='<div class="approach-column">'
     for j,(name,ps) in enumerate(groups):
+     if approach_columns and j==3:body+='</div><div class="approach-column">'
      partner=key=='home' and idx==2
      body+='<article class="content-item">'
      if partner:body+=img(images[list(labels)[j+1]],cls='partner-art',alt='')
@@ -158,6 +162,7 @@ for key,blocks in content.items():
      if partner:body+=f'<a class="text-link" href="{list(routes.values())[j+1]}">Explore partnership</a>'
      if key=='ecosystem' and name=='PM4MH':body+='<a class="button pm4mh-contact" href="mailto:mary@sparkshealthcaresolutions.com">Learn more about PM4MH</a>'
      body+='</article>'
+    if approach_columns:body+='</div>'
     body+='</div>'
    elif opening:pass
   body+='</div></section>'

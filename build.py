@@ -21,7 +21,7 @@ shutil.copy2(A/'favicon-thin-s-v5.ico',D/'favicon.ico')
 E=html.escape
 routes={k:'/' if k=='home' else '/'+k for k in labels}
 def link(k):return routes[k]
-def a(k, href=None):return f'<a href="{href or link(k)}">{E(labels[k])}</a>'
+def a(k, fragment=""):return f'<a href="{link(k)}{fragment}">{E(labels[k])}</a>'
 def slug(s):return re.sub('[^a-z0-9]+','-',s.lower()).strip('-')
 def img(name,cls='',alt='',lazy=True):
  variants=f' data-art-light="/assets/{name}.png" data-art-dark="/assets/{name}-dark.png"' if name not in {'cognitive-wellness','cognitive-wellness-extended'} and (A/(name+'-dark.png')).exists() else ''
@@ -161,8 +161,8 @@ for key,blocks in content.items():
     body+='</div>'
    elif opening:pass
   body+='</div></section>'
- footer='<footer><div class="wrap footer-grid"><div>'+'<img class="footer-logo" src="/assets/footer-logo-stacked.svg" alt="Sparks Healthcare Solutions" width="140" height="122" loading="lazy">'+'<p>Making Precision Medicine<br>Work for Mental Health</p></div><div><h3>Explore</h3>'+a('home')+a('about')+'</div><div><h3>Who We Work With</h3>'+''.join(a(k, '#top' if k == key == 'funders-%26-advocates' else None) for k in list(labels)[1:4])+'</div><div><h3>Let’s connect</h3><a href="mailto:info@sparkshealthcaresolutions.com">info@sparkshealthcaresolutions.com</a></div></div><div class="wrap footer-bottom">© 2026 Sparks Healthcare Solutions, LLC. All rights reserved.</div></footer>'
- page='<!doctype html><html lang="en" data-design-layout="atelier" data-design-palette="dark" data-design-font="manrope"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(labels[key])+' | Sparks Healthcare Solutions</title><meta name="description" content="'+E(next(v for t,v in intro if t=='p'))+'"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body'+(' id="top"' if key=='funders-%26-advocates' else '')+' data-page="'+key+'"><a class="skip" href="#main">Skip to content</a><header><div class="wrap header-inner">'+nav+'</div></header><main id="main" tabindex="-1">'+hero+body+'</main>'+footer+'</body></html>'
+ footer='<footer><div class="wrap footer-grid"><div>'+'<img class="footer-logo" src="/assets/footer-logo-stacked.svg" alt="Sparks Healthcare Solutions" width="140" height="122" loading="lazy">'+'<p>Making Precision Medicine<br>Work for Mental Health</p></div><div><h3>Explore</h3>'+a('home', '#top')+a('about', '#top')+'</div><div><h3>Who We Work With</h3>'+''.join(a(k, '#top') for k in list(labels)[1:4])+'</div><div><h3>Let’s connect</h3><a href="mailto:info@sparkshealthcaresolutions.com">info@sparkshealthcaresolutions.com</a></div></div><div class="wrap footer-bottom">© 2026 Sparks Healthcare Solutions, LLC. All rights reserved.</div></footer>'
+ page='<!doctype html><html lang="en" data-design-layout="atelier" data-design-palette="dark" data-design-font="manrope"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+E(labels[key])+' | Sparks Healthcare Solutions</title><meta name="description" content="'+E(next(v for t,v in intro if t=='p'))+'"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body id="top" data-page="'+key+'"><a class="skip" href="#main">Skip to content</a><header><div class="wrap header-inner">'+nav+'</div></header><main id="main" tabindex="-1">'+hero+body+'</main>'+footer+'</body></html>'
  override=seo.get('pages',{}).get(key,{})
  title=override.get('title',next(v for t,v in intro if t=='h1')+' | '+seo['site_name'])
  social_title=override.get('social_title',next(v for t,v in intro if t=='h1') if key=='home' else title)
